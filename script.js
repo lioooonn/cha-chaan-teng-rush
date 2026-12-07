@@ -6,7 +6,7 @@
   const PENALTY_SECONDS = 2.0;
   const BEST_SCORE_KEY = 'cha_chaan_teng_rush_best_v1';
 
-  // 港式茶記餐牌資料庫
+  // 港式茶記餐牌資料庫（46款經典港味）
   const MENU_ITEMS = [
     // 左側：主食與點心 (food)
     { name: '干炒牛河', sub: '鑊氣十足・大碟炒河', emoji: '🍜', category: 'food' },
@@ -21,6 +21,18 @@
     { name: '蝦餃燒賣', sub: '一籠點心・茶記早市', emoji: '🥟', category: 'food' },
     { name: '焗豬扒飯', sub: '茄汁芝士・金黃焗飯', emoji: '🍛', category: 'food' },
     { name: '公司三文治', sub: '三層足料・烘底切邊', emoji: '🥪', category: 'food' },
+    { name: '五香肉丁麵', sub: '經典常餐・配煎雙蛋', emoji: '🍜', category: 'food' },
+    { name: '火腿通粉', sub: '清湯滾通・早市必食', emoji: '🥣', category: 'food' },
+    { name: '揚州炒飯', sub: '蝦仁叉燒・粒粒分明', emoji: '🍚', category: 'food' },
+    { name: '星洲炒米', sub: '咖哩微辣・鑊氣米粉', emoji: '🍝', category: 'food' },
+    { name: '羅宋湯意粉', sub: '紅湯足料・茶記碟頭', emoji: '🍝', category: 'food' },
+    { name: '雞扒撈丁', sub: '香脆煎雞扒・配麻油丁麵', emoji: '🍗', category: 'food' },
+    { name: '瑞士雞翼飯', sub: '甜豉油汁・入味嫩滑', emoji: '🍗', category: 'food' },
+    { name: '滑蛋蝦仁飯', sub: '金黃嫩滑・爽口大蝦', emoji: '🍤', category: 'food' },
+    { name: '鮮牛肉通粉', sub: '嫩滑牛肉・早餐靈魂', emoji: '🥣', category: 'food' },
+    { name: '炸雞髀薯條', sub: '下午茶王・外脆內嫩', emoji: '🍗', category: 'food' },
+    { name: '豬扒包', sub: '脆皮豬仔包・夾厚煎豬扒', emoji: '🥖', category: 'food' },
+    { name: '魚蛋燒賣', sub: '街頭小食・甜豉油辣油', emoji: '🍢', category: 'food' },
 
     // 右側：特飲與甜品 (drink)
     { name: '凍檸茶', sub: '少甜少冰・篤爆檸檬', emoji: '🍋', category: 'drink' },
@@ -34,7 +46,41 @@
     { name: '杏仁霜', sub: '香濃杏仁・暖笠笠', emoji: '🥛', category: 'drink' },
     { name: '楊枝甘露', sub: '芒果西米・消暑甜品', emoji: '🥭', category: 'drink' },
     { name: '紅豆沙', sub: '陳皮老火・綿密糖水', emoji: '🥣', category: 'drink' },
-    { name: '滾水蛋', sub: '和尚跳海・懷舊熱飲', emoji: '🥚', category: 'drink' }
+    { name: '滾水蛋', sub: '和尚跳海・懷舊熱飲', emoji: '🥚', category: 'drink' },
+    { name: '凍好立克', sub: '麥芽奶香・經典熱賣', emoji: '🥛', category: 'drink' },
+    { name: '熱朱古力', sub: '香濃可可・暖笠笠', emoji: '☕', category: 'drink' },
+    { name: '菠蘿冰', sub: '冰涼菠蘿粒・消暑特飲', emoji: '🍍', category: 'drink' },
+    { name: '雜果賓治', sub: '七彩鮮果・懷舊特飲', emoji: '🍹', category: 'drink' },
+    { name: '黑牛', sub: '可樂加朱古力雪糕', emoji: '🍨', category: 'drink' },
+    { name: '白雪公主', sub: '雪碧加雲呢拿雪糕', emoji: '🍨', category: 'drink' },
+    { name: '凍檸蜜', sub: '清潤蜂蜜・滋潤喉嚨', emoji: '🍯', category: 'drink' },
+    { name: '檸檬利賓納', sub: '黑加侖子・酸甜開胃', emoji: '🍇', category: 'drink' },
+    { name: '芝麻糊', sub: '石磨香濃・懷舊糖水', emoji: '🥣', category: 'drink' },
+    { name: '豆腐花', sub: '滑溜豆香・黃糖薑汁', emoji: '🍮', category: 'drink' }
+  ];
+
+  // 茶記阿姐／水吧大佬搞怪對白
+  const GOOD_QUOTES = [
+    '靚仔！手腳好快喎！',
+    '唔該晒，呢單出得！',
+    '寫單快靚正，抵讚！',
+    '熟客都話你醒目！',
+    '嘩！呢手功夫幾流暢！'
+  ];
+
+  const RUSH_QUOTES = [
+    '🔥 午市爆場！頂住呀伙記！',
+    '⚡ 水吧著火啦！雙倍搶分！',
+    '🚀 出餐快過閃電，老闆加人工！',
+    '🔥 全場嗌緊唔該，繼續衝！'
+  ];
+
+  const BAD_QUOTES = [
+    '喂！呢單唔係放呢邊呀！',
+    '阿叔等緊食飯，你送去水吧做咩？',
+    '落錯單扣兩秒，睇清楚先好出！',
+    '哎呀！廚房阿哥問你做緊咩呀！',
+    '唔好手震呀，穩住陣腳！'
   ];
 
   // DOM 元素
@@ -48,17 +94,24 @@
   const rushBanner = document.getElementById('rush-banner');
   const arena = document.getElementById('arena');
 
+  const chefBar = document.getElementById('chef-bar');
+  const chefAvatar = document.getElementById('chef-avatar');
+  const chefQuote = document.getElementById('chef-quote');
+
   const zoneLeft = document.getElementById('zone-left');
   const zoneRight = document.getElementById('zone-right');
   const activeCard = document.getElementById('active-card');
   const ticketNo = document.getElementById('ticket-no');
+  const ticketTag = document.getElementById('ticket-tag');
   const cardEmoji = document.getElementById('card-emoji');
   const cardName = document.getElementById('card-name');
   const cardSub = document.getElementById('card-sub');
+  const cardStamp = document.getElementById('card-stamp');
 
   const nextEmoji = document.getElementById('next-emoji');
   const nextName = document.getElementById('next-name');
   const feedbackLayer = document.getElementById('feedback-layer');
+  const particleLayer = document.getElementById('particle-layer');
 
   const btnMute = document.getElementById('btn-mute');
   const muteIcon = document.getElementById('mute-icon');
@@ -78,7 +131,7 @@
   const resultCounts = document.getElementById('result-counts');
   const newRecordBadge = document.getElementById('new-record-badge');
 
-  // Web Audio API 音效模組
+  // 搞怪 Web Audio API 音效引擎
   let audioCtx = null;
   let isMuted = false;
 
@@ -95,45 +148,63 @@
     }
   }
 
-  function playTone(freq, duration, type = 'triangle', gainVal = 0.14, delay = 0) {
+  function playSweep(startFreq, endFreq, duration, type = 'sine', gainVal = 0.14, delay = 0) {
     if (isMuted || !audioCtx) return;
-    const startAt = audioCtx.currentTime + delay;
+    const now = audioCtx.currentTime + delay;
     const osc = audioCtx.createOscillator();
     const gain = audioCtx.createGain();
     osc.type = type;
-    osc.frequency.setValueAtTime(freq, startAt);
-    gain.gain.setValueAtTime(gainVal, startAt);
-    gain.gain.exponentialRampToValueAtTime(0.001, startAt + duration);
+    osc.frequency.setValueAtTime(startFreq, now);
+    osc.frequency.exponentialRampToValueAtTime(Math.max(20, endFreq), now + duration);
+    gain.gain.setValueAtTime(gainVal, now);
+    gain.gain.exponentialRampToValueAtTime(0.001, now + duration);
     osc.connect(gain);
     gain.connect(audioCtx.destination);
-    osc.start(startAt);
-    osc.stop(startAt + duration);
+    osc.start(now);
+    osc.stop(now + duration);
   }
 
+  // 答對音效：彈跳泡泡音 + 偶爾收銀機叮噹！
   function playCorrectSound(comboCount, isRush) {
-    const scale = [523.25, 587.33, 659.25, 783.99, 880.0, 1046.5];
-    const baseFreq = scale[Math.min(comboCount - 1, scale.length - 1)] || 523.25;
-    playTone(baseFreq, 0.09, 'triangle', 0.13);
-    if (isRush) {
-      playTone(baseFreq * 1.25, 0.1, 'sine', 0.1, 0.045);
+    const scale = [523.25, 587.33, 659.25, 783.99, 880.0, 1046.5, 1174.66];
+    const base = scale[Math.min(comboCount - 1, scale.length - 1)] || 523.25;
+
+    // 卡通 Q 彈「啵！」向上滑音
+    playSweep(base * 0.72, base * 1.18, 0.085, 'triangle', 0.15, 0);
+
+    // 每逢 3 連擊或 Rush Hour 加上收銀機清脆叮噹
+    if (isRush || comboCount % 3 === 0) {
+      playSweep(1567.98, 1567.98, 0.09, 'sine', 0.11, 0.045);
+      playSweep(2093.0, 2093.0, 0.13, 'sine', 0.1, 0.09);
     }
   }
 
+  // 答錯音效：卡通滑稽敗北號角「Wah-wah-waaaah~」+ 彈簧怪聲
   function playWrongSound() {
-    playTone(170, 0.14, 'sawtooth', 0.14, 0);
-    playTone(125, 0.18, 'sawtooth', 0.12, 0.08);
+    playSweep(330, 240, 0.12, 'sawtooth', 0.13, 0);
+    playSweep(235, 115, 0.26, 'sawtooth', 0.14, 0.11);
+    playSweep(480, 150, 0.16, 'square', 0.07, 0.02);
   }
 
+  // 進入 RUSH HOUR 號角
   function playRushStartSound() {
-    playTone(523.25, 0.08, 'square', 0.08, 0);
-    playTone(659.25, 0.08, 'square', 0.08, 0.07);
-    playTone(783.99, 0.14, 'square', 0.09, 0.14);
+    playSweep(523.25, 659.25, 0.07, 'square', 0.08, 0);
+    playSweep(659.25, 783.99, 0.07, 'square', 0.08, 0.065);
+    playSweep(783.99, 1046.5, 0.14, 'triangle', 0.14, 0.13);
   }
 
-  function playEndSound() {
-    playTone(659.25, 0.12, 'triangle', 0.14, 0);
-    playTone(523.25, 0.12, 'triangle', 0.14, 0.11);
-    playTone(783.99, 0.25, 'sine', 0.16, 0.22);
+  // 收工結算鐘聲
+  function playEndSound(finalScore) {
+    if (finalScore >= 1500) {
+      // 開心收銀機連響
+      playSweep(783.99, 783.99, 0.1, 'triangle', 0.13, 0);
+      playSweep(987.77, 987.77, 0.1, 'triangle', 0.13, 0.1);
+      playSweep(1318.51, 1318.51, 0.28, 'sine', 0.15, 0.2);
+    } else {
+      // 幽默收檔音
+      playSweep(523.25, 440, 0.12, 'triangle', 0.13, 0);
+      playSweep(440, 349.23, 0.25, 'triangle', 0.13, 0.12);
+    }
   }
 
   // 遊戲狀態
@@ -154,7 +225,6 @@
   let rafId = null;
   let lastTimestamp = 0;
 
-  // 拖曳狀態
   let isDragging = false;
   let dragStartX = 0;
   let dragStartY = 0;
@@ -178,9 +248,7 @@
       hudBest.textContent = bestScore.toLocaleString();
       try {
         localStorage.setItem(BEST_SCORE_KEY, String(bestScore));
-      } catch (err) {
-        // 忽略無痕模式或儲存限制
-      }
+      } catch (err) {}
       return true;
     }
     return false;
@@ -196,11 +264,51 @@
     return candidate;
   }
 
+  function setChefMood(mood, customText = null) {
+    chefBar.classList.remove('chef-good', 'chef-bad', 'chef-rush');
+    if (mood === 'good') {
+      chefBar.classList.add('chef-good');
+      chefAvatar.textContent = '👨‍🍳';
+      chefQuote.textContent = customText || GOOD_QUOTES[Math.floor(Math.random() * GOOD_QUOTES.length)];
+    } else if (mood === 'rush') {
+      chefBar.classList.add('chef-rush');
+      chefAvatar.textContent = '😎';
+      chefQuote.textContent = customText || RUSH_QUOTES[Math.floor(Math.random() * RUSH_QUOTES.length)];
+    } else if (mood === 'bad') {
+      chefBar.classList.add('chef-bad');
+      chefAvatar.textContent = '🤯';
+      chefQuote.textContent = customText || BAD_QUOTES[Math.floor(Math.random() * BAD_QUOTES.length)];
+    } else {
+      chefAvatar.textContent = '👨‍🍳';
+      chefQuote.textContent = customText || '準備好未？午市好快爆場㗎！';
+    }
+  }
+
+  function spawnParticles(isRush) {
+    const icons = isRush ? ['🔥', '⚡', '✨', '💰'] : ['✨', '⭐', '👍'];
+    const count = isRush ? 10 : 6;
+    for (let i = 0; i < count; i++) {
+      const p = document.createElement('span');
+      p.className = 'particle';
+      p.textContent = icons[i % icons.length];
+      const angle = (Math.PI * 2 * i) / count + (Math.random() - 0.5) * 0.4;
+      const dist = 55 + Math.random() * 65;
+      p.style.setProperty('--tx', `${Math.round(Math.cos(angle) * dist)}px`);
+      p.style.setProperty('--ty', `${Math.round(Math.sin(angle) * dist)}px`);
+      p.style.setProperty('--rot', `${Math.round((Math.random() - 0.5) * 180)}deg`);
+      particleLayer.appendChild(p);
+      setTimeout(() => p.remove(), 600);
+    }
+  }
+
   function renderCards(animate = true) {
     ticketNo.textContent = `#${String(ticketIndex).padStart(3, '0')}`;
+    ticketTag.textContent = isRushHour ? '🔥 急急急單' : '堂食／外賣';
     cardEmoji.textContent = currentItem.emoji;
     cardName.textContent = currentItem.name;
     cardSub.textContent = currentItem.sub;
+    cardStamp.className = 'card-stamp';
+    cardStamp.textContent = '';
 
     nextEmoji.textContent = nextItem.emoji;
     nextName.textContent = nextItem.name;
@@ -233,9 +341,7 @@
     el.className = `float-msg ${kind}`;
     el.textContent = text;
     feedbackLayer.appendChild(el);
-    setTimeout(() => {
-      el.remove();
-    }, 720);
+    setTimeout(() => el.remove(), 760);
   }
 
   function advanceToNextCard() {
@@ -266,7 +372,9 @@
       score += earned;
 
       playCorrectSound(combo, isRushHour);
+      spawnParticles(isRushHour);
       spawnFeedback(isRushHour ? `+${earned} 🔥2x` : `+${earned}`, isRushHour ? 'rush' : 'good');
+      setChefMood(isRushHour ? 'rush' : 'good');
       advanceToNextCard();
       updateHUD();
     } else {
@@ -277,22 +385,30 @@
 
       playWrongSound();
       spawnFeedback(`-${PENALTY_SECONDS}s 錯單！`, 'bad');
+      setChefMood('bad');
+
+      cardStamp.textContent = '❌ 錯單';
+      cardStamp.className = 'card-stamp show-bad';
 
       inputLocked = true;
       activeCard.style.transform = '';
       activeCard.classList.remove('wrong-shake');
+      arena.classList.remove('screen-shake');
       void activeCard.offsetWidth;
       activeCard.classList.add('wrong-shake');
+      arena.classList.add('screen-shake');
 
       updateHUD();
 
       setTimeout(() => {
         activeCard.classList.remove('wrong-shake');
+        arena.classList.remove('screen-shake');
+        cardStamp.className = 'card-stamp';
         inputLocked = false;
         if (timeLeft <= 0 && isPlaying) {
           finishGame();
         }
-      }, isRushHour ? 200 : 320);
+      }, 320);
     }
   }
 
@@ -337,7 +453,7 @@
       rafId = null;
     }
 
-    playEndSound();
+    playEndSound(score);
     const isNewRecord = saveBestScore();
     const totalAttempts = correctCount + wrongCount;
     const accuracy = totalAttempts > 0 ? Math.round((correctCount / totalAttempts) * 100) : 0;
@@ -394,6 +510,7 @@
     isRushHour = false;
     lastTimestamp = 0;
 
+    setChefMood('idle', '開檔啦！左邊廚房、右邊水吧，千祈唔好送錯！');
     currentItem = pickRandomItem();
     nextItem = pickRandomItem(currentItem);
     renderCards(true);
@@ -402,7 +519,6 @@
     rafId = requestAnimationFrame(tick);
   }
 
-  // 滑鼠 / 觸控拖曳卡片
   function clearZoneHighlights() {
     zoneLeft.classList.remove('drag-hover');
     zoneRight.classList.remove('drag-hover');
@@ -445,7 +561,6 @@
       return;
     }
 
-    // 判斷拖曳距離或落點是否在左右分類區內
     const leftRect = zoneLeft.getBoundingClientRect();
     const rightRect = zoneRight.getBoundingClientRect();
     const inLeftZone =
@@ -476,7 +591,6 @@
     clearZoneHighlights();
   });
 
-  // 點擊左右分類區
   zoneLeft.addEventListener('click', () => {
     ensureAudio();
     handleClassification('food');
@@ -487,7 +601,6 @@
     handleClassification('drink');
   });
 
-  // 鍵盤操作：ArrowLeft / ArrowRight / A / D
   window.addEventListener('keydown', (e) => {
     if (!isPlaying || inputLocked) return;
     if (e.key === 'ArrowLeft' || e.key === 'a' || e.key === 'A') {
@@ -501,7 +614,6 @@
     }
   });
 
-  // 靜音切換
   btnMute.addEventListener('click', () => {
     isMuted = !isMuted;
     muteIcon.textContent = isMuted ? '🔇' : '🔊';
@@ -512,6 +624,5 @@
   btnStart.addEventListener('click', startGame);
   btnRestart.addEventListener('click', startGame);
 
-  // 初始化
   loadBestScore();
 })();
