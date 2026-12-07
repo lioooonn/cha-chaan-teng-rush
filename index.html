@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>茶記出餐狂潮 · Cha Chaan Teng Rush</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- 頂部招牌列 -->
+    <header class="top-bar">
+      <div class="brand">
+        <div class="brand-badge">茶記</div>
+        <div class="brand-text">
+          <h1>茶記出餐狂潮</h1>
+          <p>CHA CHAAN TENG RUSH</p>
+        </div>
+      </div>
+
+      <button id="btn-mute" class="mute-btn" type="button" aria-label="切換音效">
+        <span id="mute-icon">🔊</span>
+        <span id="mute-label">開聲</span>
+      </button>
+    </header>
+
+    <!-- 狀態儀表板 -->
+    <section class="hud-bar" aria-label="遊戲狀態">
+      <div class="hud-card hud-time">
+        <span class="hud-label">剩餘時間</span>
+        <div class="time-row">
+          <strong id="hud-timer">35.0s</strong>
+        </div>
+        <div class="time-track">
+          <div id="time-fill" class="time-fill"></div>
+        </div>
+      </div>
+
+      <div class="hud-card">
+        <span class="hud-label">目前分數</span>
+        <strong id="hud-score" class="tabular">0</strong>
+        <span class="hud-sub">最高：<span id="hud-best" class="tabular">0</span></span>
+      </div>
+
+      <div class="hud-card">
+        <span class="hud-label">連擊 COMBO</span>
+        <strong id="hud-combo" class="tabular">0</strong>
+        <span id="rush-pill" class="rush-pill">一般節奏</span>
+      </div>
+    </section>
+
+    <!-- Rush Hour 橫幅 -->
+    <div id="rush-banner" class="rush-banner" aria-live="polite">
+      🔥 RUSH HOUR 午市爆場！雙倍得分＋極速出餐！
+    </div>
+
+    <!-- 主遊戲舞台 -->
+    <main id="arena" class="arena">
+      <!-- 左側：主食與點心 -->
+      <button id="zone-left" class="drop-zone zone-left" type="button" data-category="food">
+        <div class="zone-stamp">主食・點心</div>
+        <div class="zone-icon">🍜</div>
+        <div class="zone-title">主食與點心</div>
+        <div class="zone-examples">干炒牛河・叉燒飯・菠蘿油・蛋撻</div>
+        <div class="zone-key">← / A / 點擊</div>
+      </button>
+
+      <!-- 中央：落單紙卡片區 -->
+      <section class="card-stage" aria-label="目前餐點">
+        <div class="ticket-rail">
+          <span class="rail-pin"></span>
+          <span>落單出餐夾</span>
+          <span class="rail-pin"></span>
+        </div>
+
+        <div id="feedback-layer" class="feedback-layer"></div>
+
+        <div class="deck-wrap">
+          <!-- 下一張預覽 -->
+          <div id="next-card" class="order-card next-card" aria-hidden="true">
+            <div class="card-top">下一張單</div>
+            <div id="next-emoji" class="card-emoji">🧋</div>
+            <div id="next-name" class="card-name">絲襪奶茶</div>
+          </div>
+
+          <!-- 當前可拖曳卡片 -->
+          <div id="active-card" class="order-card active-card" role="region" aria-live="polite">
+            <div class="card-header">
+              <span class="ticket-no" id="ticket-no">#001</span>
+              <span class="ticket-tag">堂食／外賣</span>
+            </div>
+            <div id="card-emoji" class="card-emoji">🍜</div>
+            <h2 id="card-name" class="card-name">干炒牛河</h2>
+            <p id="card-sub" class="card-sub">鑊氣十足・大碟炒河</p>
+            <div class="drag-hint">左右滑動、點選兩側或按 ← → 分類</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 右側：特飲與甜品 -->
+      <button id="zone-right" class="drop-zone zone-right" type="button" data-category="drink">
+        <div class="zone-stamp">特飲・甜品</div>
+        <div class="zone-icon">🧋</div>
+        <div class="zone-title">特飲與甜品</div>
+        <div class="zone-examples">凍檸茶・絲襪奶茶・紅豆冰・燉奶</div>
+        <div class="zone-key">→ / D / 點擊</div>
+      </button>
+    </main>
+
+    <!-- 開始畫面 -->
+    <div id="screen-start" class="overlay">
+      <div class="modal-card menu-board">
+        <div class="menu-ribbon">歡迎光臨・茶記開檔</div>
+        <h2>茶記出餐狂潮</h2>
+        <p class="modal-lead">
+          限時 <strong>35 秒</strong>！幫水吧同廚房極速分類落單，唔好送錯枱呀！
+        </p>
+
+        <div class="rule-grid">
+          <div class="rule-box left-rule">
+            <div class="rule-head">← / A · 左側</div>
+            <div class="rule-body"><strong>主食與點心</strong><br />干炒牛河、叉燒飯、菠蘿油、蛋撻、西多士、腸粉</div>
+          </div>
+          <div class="rule-box right-rule">
+            <div class="rule-head">→ / D · 右側</div>
+            <div class="rule-body"><strong>特飲與甜品</strong><br />凍檸茶、絲襪奶茶、紅豆冰、檸樂煲薑、鴛鴦、燉奶</div>
+          </div>
+        </div>
+
+        <ul class="rule-tips">
+          <li>🔥 連續答對 <strong>5 題</strong> 進入 <strong>RUSH HOUR</strong>，雙倍得分並加快出餐節奏！</li>
+          <li>⚠️ 分錯會重置 Combo 兼 <strong>扣減 2 秒</strong>，手快都要睇清楚！</li>
+          <li>🖱️ 支援鍵盤 <code>←</code>/<code>→</code>、<code>A</code>/<code>D</code>、點擊左右分類區，或直接拖曳卡片。</li>
+        </ul>
+
+        <button id="btn-start" class="primary-btn" type="button">開工出餐！</button>
+      </div>
+    </div>
+
+    <!-- 結算畫面 -->
+    <div id="screen-result" class="overlay hidden">
+      <div class="modal-card receipt-card">
+        <div class="receipt-top">茶記收銀處・埋單結算</div>
+        <div id="result-title" class="result-rank">資深伙記</div>
+        <p id="result-desc" class="result-desc">寫單快靚正，熟客都讚你醒目！</p>
+
+        <div id="new-record-badge" class="new-record hidden">🏆 刷新本店最高紀錄！</div>
+
+        <div class="receipt-stats">
+          <div class="stat-item">
+            <span>總分</span>
+            <strong id="result-score" class="tabular">0</strong>
+          </div>
+          <div class="stat-item">
+            <span>最高分</span>
+            <strong id="result-best" class="tabular">0</strong>
+          </div>
+          <div class="stat-item">
+            <span>最高連擊</span>
+            <strong id="result-combo" class="tabular">0</strong>
+          </div>
+          <div class="stat-item">
+            <span>準確率</span>
+            <strong id="result-accuracy" class="tabular">0%</strong>
+          </div>
+        </div>
+
+        <div class="receipt-detail">
+          <span>出餐統計：</span>
+          <span id="result-counts">答對 0 單 / 答錯 0 單</span>
+        </div>
+
+        <button id="btn-restart" class="primary-btn" type="button">再玩一局</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
