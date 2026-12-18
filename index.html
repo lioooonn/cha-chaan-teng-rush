@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>茶記出餐狂潮 · 阿金開聲版</title>
+<title>茶記出餐狂潮 · 中英雙語版</title>
 <meta name="theme-color" content="#162a39">
 <meta name="description" content="35 秒挑戰港式茶記！同阿金師傅一齊左右分單、夾啱孖寶、解鎖 46 款茶記美食。">
 <link rel="icon" href="data:,">
@@ -553,6 +553,137 @@ dialog{font-size:clamp(16px,2.22vh,21px);font-weight:600}
  }
 }
 
+/* Both language switches stay reachable when the menu or receipt is open. */
+.tile.language{color:#ffe08a;width:auto;gap:.35em;padding-inline:.59em;font-weight:850;letter-spacing:.01em}
+.language .ico{shape-rendering:geometricPrecision;width:1.05em;height:1.05em}
+.language span{font-size:.91em}
+.language:hover{color:#fff2c5}
+#panelLanguage{position:absolute;left:.78em;top:.65em;font-size:.84em;height:2.2em;min-height:32px;z-index:1}
+#paper header{padding-top:0}
+#paper header #eyebrow{display:flex;justify-content:center;align-items:center;min-height:2em;font-size:max(14px,.8em);letter-spacing:.06em;padding-inline:4.6em;line-height:1.3}
+#panelTitle{margin-top:.46em;text-wrap:balance}
+html:lang(en){--read:Arial,Helvetica,sans-serif;font-synthesis:weight}
+html:lang(en) .language span{font-family:"PingFang TC",system-ui,sans-serif}
+html:lang(en) .big{letter-spacing:.01em}
+html:lang(en) .raised,html:lang(en) .pair button{letter-spacing:0}
+html:lang(en) #hello{white-space:normal;text-wrap:balance;line-height:1.22}
+html:lang(en) #message{white-space:normal;width:max-content;min-width:0;max-width:min(62vw,62vh);line-height:1.19;text-wrap:balance}
+html:lang(en) .zone span{letter-spacing:0;font-size:1.02em}
+html:lang(en) .zone small{letter-spacing:0;font-size:max(14px,.58em)}
+html:lang(en) #name{width:100%;font-size:max(18px,calc(var(--cardw)*.098));letter-spacing:-.022em;line-height:1.02;white-space:normal;text-wrap:balance;margin-top:.12em}
+html:lang(en) #name.long{font-size:max(17px,calc(var(--cardw)*.087))}
+html:lang(en) #tagline{white-space:normal;text-wrap:balance;font-size:max(14px,calc(var(--cardw)*.053));line-height:1.15;width:100%;margin:.32em 0 .46em}
+html:lang(en) #ticket .stub,html:lang(en) #foot{font-size:max(14px,calc(var(--cardw)*.052));line-height:1.1}
+html:lang(en) #foot{gap:.46em}
+html:lang(en) #next{text-align:right;text-wrap:balance}
+html:lang(en) #nextCaption{font-size:1em}
+html:lang(en) .gallery button{overflow-wrap:anywhere;text-wrap:balance;display:flex;flex-direction:column;align-items:center;padding:.32em .18em .45em;text-align:center}
+html:lang(en) #panelTitle{font-size:1.56em}
+html:lang(en) #paper .pair button{white-space:normal;line-height:1.1;font-size:1em}
+html:lang(en) #paper p{line-height:1.4}
+html:lang(en) #paper .rule strong{font-weight:800}
+html:lang(en) #paper .rule small{line-height:1.4;margin-top:.32em}
+html:lang(en) #paper .targets span{text-wrap:balance}
+html:lang(en) #paper .tip{font-size:max(16px,.94em)}
+html:lang(en) #summaryLine{line-height:1.28}
+@media(min-aspect-ratio:1/1){
+ html:lang(en) #home .pair button{font-size:min(1.8vw,3vh)}
+ html:lang(en) #hello{width:max-content;max-width:min(25.5vw,37vh)}
+}
+@media(min-aspect-ratio:1/1) and (max-aspect-ratio:14/10){
+ #scene:not([data-state=home]) #language .ico{display:none}
+ #scene:not([data-state=home]) .tools{gap:.54em}
+ #scene:not([data-state=home]) #bar{font-size:2.1vw}
+ html:lang(en) #hello{max-width:26vw}
+}
+@media(max-aspect-ratio:1/1){
+ .tools,#scene:not([data-state=home]) .tools{gap:clamp(10px,2.6vw,18px)}
+ #scene:not([data-state=home]) .best{display:none}
+ #scene:not([data-state=home]) #bar{justify-content:flex-end}
+ #stats{width:calc(92vw - max(157px,34vw))}
+ #language{padding-inline:.46em}
+ #scene:not([data-state=home]) #language .ico{display:none}
+ html:lang(en) #hello{min-width:0;max-width:84vw;width:max-content}
+ html:lang(en) #message{max-width:63vw;font-size:min(4.6vw,2.56vh)}
+ html:lang(en) #howto{font-size:min(4vw,2.26vh);padding-inline:.55em}
+ html:lang(en) .zone{grid-template-columns:34% 66%;padding-inline:.12em}
+ html:lang(en) .zone small{font-size:clamp(13px,min(3.65vw,2.14vh),19px);white-space:normal;max-width:100%;line-height:1.04;align-self:center;text-wrap:balance}
+ html:lang(en) .zone span{font-size:1em}
+ html:lang(en) #comboMeter{gap:.52em;font-size:min(3.95vw,2.4vh)}
+ html:lang(en) #scene[data-state=home] .counterHint{font-size:min(3.67vw,2.17vh)}
+}
+@media(min-aspect-ratio:7/10) and (max-aspect-ratio:1/1){
+ html:lang(en) #hello{max-width:32vw;left:102%;font-size:2.5vw}
+}
+@media(max-width:580px){
+ #voice{width:2.28em;padding:0}
+ #voice span{display:none}
+ #voice:after{left:48%}
+ #language{min-width:42px}
+ #paper header #eyebrow{font-size:14px;padding-inline:4.1em}
+ #panelLanguage{font-size:15px;left:.85em;top:.72em;padding-inline:.44em}
+ #panelLanguage .ico{display:none}
+ #paper header{padding-top:0}
+ #paper header #panelTitle{margin-top:.56em}
+ html:lang(en) #home .pair button{font-size:min(4.3vw,2.95vh);gap:.26em}
+ html:lang(en) #hello{max-width:89vw}
+ html:lang(en) .gallery button{font-size:max(14px,3.7vw)}
+ html:lang(en) .totals div{font-size:max(13px,3.5vw)}
+ html:lang(en) .totals{gap:.3em;margin-inline:-.22em}
+ html:lang(en) #paper .targets{gap:.24em}
+ html:lang(en) #paper .targets span{font-size:14px}
+}
+@media(max-width:400px){
+ #stats{left:3.5vw;width:calc(93vw - 151px);font-size:14px}
+ #stats b{font-size:clamp(15px,4.66vw,18px)}
+ #stats div:nth-child(2){flex:1.35}
+ #stats small{font-size:13px}
+ .best{gap:.35em}
+}
+@media(max-width:375px){
+ #bar .best .ico{display:none}
+ #language .ico{display:none}
+ html:lang(en) #paper .totals{display:grid;grid-template-columns:repeat(3,1fr);row-gap:.5em}
+}
+@media(max-width:345px){
+ #bar .best span{display:none}
+ #bar .best .ico{display:inline-block}
+ #stats{width:calc(93vw - 142px)}
+ .tools,#scene:not([data-state=home]) .tools{gap:9px}
+ #scene:not([data-state=home]) .tile{min-width:34px;min-height:36px}
+ #scene:not([data-state=home]) #language{padding-inline:.32em}
+ #stats b{font-size:15px}
+ html:lang(en) #comboMeter{font-size:14px}
+ html:lang(en) #home .pair button{font-size:14px}
+ html:lang(en) #paper .gallery{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-height:540px) and (min-aspect-ratio:1/1){
+ .tools{gap:10px}
+ #scene:not([data-state=home]) #language{padding-inline:.3em}
+ #scene:not([data-state=home]) #language .ico{display:none}
+ html:lang(en) #message{max-width:74vw;line-height:1.1}
+ html:lang(en) #hello{max-width:min(28vw,48vh);font-size:clamp(12px,3.3vh,16px)}
+ html:lang(en) #ticket .stub,html:lang(en) #foot{font-size:clamp(12px,3.44vh,16px)}
+ html:lang(en) #name{margin:.15em 0 .3em}
+ html:lang(en) #ticket.miss #tagline,html:lang(en) #ticket.special #tagline{font-size:clamp(12px,3.48vh,16px)}
+ html:lang(en) .zone small{font-size:clamp(12px,3.57vh,16px);white-space:normal;line-height:1.1}
+}
+#paper{position:relative}
+@media(max-aspect-ratio:1/1) and (max-width:410px){
+ #language .ico{display:none}
+ html:lang(en) #game{--cardw:min(80vw,42vh);--cardw:min(80vw,42dvh)}
+ html:lang(en) #ticket{padding:2.1% 4.9%}
+ html:lang(en) #name{font-size:max(18px,calc(var(--cardw)*.087))}
+ html:lang(en) #name.long{font-size:max(17px,calc(var(--cardw)*.077))}
+ html:lang(en) #ticket .stub,html:lang(en) #foot{font-size:14px}
+ html:lang(en) #tagline{font-size:max(14px,calc(var(--cardw)*.05));margin:.19em 0 .32em}
+ html:lang(en) .zone small{font-size:clamp(13px,3.62vw,15px)}
+}
+@media(max-aspect-ratio:1/1) and (max-height:680px){
+ html:lang(en) #foot{padding-top:.22em}
+ html:lang(en) #ticket .stub{padding-bottom:.25em}
+}
+
 </style>
 </head>
 <body>
@@ -569,6 +700,7 @@ dialog{font-size:clamp(16px,2.22vh,21px);font-weight:600}
 <symbol id="star" viewBox="0 0 18 18"><path fill="currentColor" d="M7 1h4v3h1v2h5v3h-2v2h-2v2h1v4h-3v-2H7v2H4v-4h1v-2H3V9H1V6h5V4h1z"/></symbol>
 <symbol id="close" viewBox="0 0 16 16"><path fill="currentColor" d="M0 0h3v2h2v2h2v2h2V4h2V2h2V0h3v3h-2v2h-2v2h-2v2h2v2h2v2h2v3h-3v-2h-2v-2H9v-2H7v2H5v2H3v2H0v-3h2v-2h2V9h2V7H4V5H2V3H0z"/></symbol>
 <symbol id="voiceWaves" viewBox="0 0 24 20"><path fill="currentColor" d="M1 8h3v5H1zm5-4h3v12H6zm5-3h3v18h-3zm5 4h3v10h-3zm5 3h2v5h-2z"/></symbol>
+<symbol id="globe" viewBox="0 0 24 24"><g stroke="currentColor" stroke-width="2" fill="none"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.6" ry="10"/><path d="M2 12h20M4 6.2Q12 10 20 6.2M4 17.8Q12 14 20 17.8"/></g></symbol>
 </defs></svg>
 <div id="scene" data-state="home">
  <div class="scenery" aria-hidden="true"><div id="rain"></div><i class="lamp l1"></i><i class="lamp l2"></i><i class="steam"></i><i class="steam s2"></i></div>
@@ -576,6 +708,7 @@ dialog{font-size:clamp(16px,2.22vh,21px);font-weight:600}
  <header id="bar">
   <div class="best tab"><svg class="ico"><use href="#trophy"/></svg><span id="bestCaption">最高分</span><b id="best">000000</b></div>
   <div class="tools">
+   <button class="tile language" id="language" type="button" aria-label="Switch to English" lang="en"><svg class="ico" aria-hidden="true"><use href="#globe"/></svg><span>EN</span></button>
    <button class="tile" id="voice" aria-pressed="true" aria-label="阿金配音"><svg class="ico"><use href="#voiceWaves"/></svg><span>貓聲</span></button>
    <button class="tile" id="sound" aria-label="關閉聲音" title="音效及音樂"><svg class="ico"><use id="soundIcon" href="#on"/></svg></button>
    <button class="tile" id="help" aria-label="玩法說明" title="玩法說明"><svg class="ico"><use href="#question"/></svg></button>
@@ -586,10 +719,10 @@ dialog{font-size:clamp(16px,2.22vh,21px);font-weight:600}
   <h1 aria-label="茶記出餐狂潮 · Cha Chaan Teng Rush"><canvas id="logo" aria-hidden="true"></canvas><i class="glint a"></i><i class="glint b"></i><i class="glint c"></i><i class="glint d"></i></h1>
   <div class="mascot"><div id="hello" class="speech" aria-live="polite">撳我，聽我講嘢！</div><button id="pet" aria-label="同阿金師傅打招呼"><canvas id="chef" width="100" height="80"></canvas></button></div>
   <div class="options">
-   <button class="raised big" id="start"><svg class="ico"><use href="#play"/></svg>開工出餐</button>
+   <button class="raised big" id="start"><svg class="ico"><use href="#play"/></svg><span>開工出餐</span></button>
    <div class="pair">
-    <button class="raised jade" id="daily"><svg class="ico"><use href="#calendar"/></svg>每日挑戰</button>
-    <button class="raised jade" id="album"><svg class="ico"><use href="#book"/></svg>茶記圖鑑</button>
+    <button class="raised jade" id="daily"><svg class="ico"><use href="#calendar"/></svg><span>每日挑戰</span></button>
+    <button class="raised jade" id="album"><svg class="ico"><use href="#book"/></svg><span>茶記圖鑑</span></button>
    </div>
   </div>
   <div class="counterHint"><i></i><span>限時 35 秒</span><em>◆</em><span>左送廚房　右送水吧</span><i></i></div>
@@ -618,6 +751,7 @@ dialog{font-size:clamp(16px,2.22vh,21px);font-weight:600}
  <div id="effects" aria-hidden="true"></div>
  <dialog id="panel" aria-labelledby="panelTitle">
   <div id="paper">
+   <button class="tile language" id="panelLanguage" type="button" aria-label="Switch to English" lang="en"><svg class="ico" aria-hidden="true"><use href="#globe"/></svg><span>EN</span></button>
    <button id="dismiss" class="tile" aria-label="關閉"><svg class="ico"><use href="#close"/></svg></button>
    <header><span id="eyebrow"></span><h2 id="panelTitle"></h2></header>
    <div id="content"></div>
@@ -629,6 +763,38 @@ dialog{font-size:clamp(16px,2.22vh,21px);font-weight:600}
 (()=>{
 // Vector wordmark on a pixel-art ribbon. Glyph outlines from Noto Sans CJK HK.
 const c=document.querySelector('#logo'),g=c.getContext('2d');
+// Bespoke English lettering, cut to the same 242 × 77 sign as the Chinese title.
+// Keep the word shapes independent of installed fonts.
+function englishWords(){
+ const glyph={
+  C:'M4 0H12L16 4V10H10.7V6L9.7 5H6.3L5.3 6V22L6.3 23H9.7L10.7 22V18H16V24L12 28H4L0 24V4Z',
+  H:'M0 0H5.3V11H10.7V0H16V28H10.7V16.4H5.3V28H0Z',
+  A:'M0 28V10L3 0H13L16 10V28H10.7V21H5.3V28ZM5.3 16H10.7V11L9.1 5H6.9L5.3 11Z',
+  N:'M0 0H5.2L11 15V0H16V28H10.9L5 13V28H0Z',
+  T:'M0 0H16V5.5H10.7V28H5.3V5.5H0Z',
+  E:'M0 0H15.5V5.2H5.3V11.2H14.1V16.4H5.3V22.8H15.5V28H0Z',
+  G:'M4 0H12L16 4V9.4H10.7V6L9.7 5H6.3L5.3 6V22L6.3 23H9.7L10.7 22V17H8V12.3H16V24L12 28H4L0 24V4Z'
+ };
+ let x=11.5;
+ return ['CHA','CHAAN','TENG'].map(word=>{
+  let d='';
+  for(const ch of word){
+   const y=8.5+4*Math.pow((x+7.6-121)/102,2);
+   let xx=0,yy=0;
+   const glyphPath=glyph[ch].replace(/([MLHVZ])([\d.]*)(?: ([\d.]+))?/g,(m,cmd,a,b)=>{
+    if(cmd==='Z')return 'Z';
+    if(cmd==='H')xx=+a;
+    else if(cmd==='V')yy=+a;
+    else{xx=+a;yy=+b}
+    return (cmd==='M'?'M':'L')+(x+.945*xx+(14-yy)*.113)+' '+(y+yy);
+   });
+   d+=glyphPath;x+=17.3;
+  }
+  x+=6.6;
+  return new Path2D(d);
+ });
+}
+window.paintSign=function(english=false){
 c.width=242*8;c.height=77*8;g.scale(8,8);
 function block(x,y,w,h,color){g.fillStyle=color;g.fillRect(x,y,w,h)}
 function poly(points, color){
@@ -644,7 +810,7 @@ function poly(points, color){
  }
 }
 const ink='#210f24';
-const words=[new Path2D('M33.9 18.55C30.38 22.71 24.03 26.34 17.38 28.48C18.09 29.21 19.09 30.83 19.51 31.72L21.76 30.83L21.43 33.67H27.54C24.77 36.5 20.99 38.98 17.18 40.53C18.1 41.12 19.63 42.44 20.34 43.2C23.73 41.49 27.43 38.95 30.44 35.98L29.61 43.17H33.74L34.57 35.91C37.56 38.32 40.84 41.12 42.5 43L45.9 40.17C44.12 38.38 40.88 35.84 38 33.67H43.87L44.24 30.5C44.9 30.76 45.56 31.03 46.23 31.22C46.91 30.2 48.32 28.55 49.35 27.69C44.38 26.44 39.29 23.86 36.46 20.96L37.22 20.1ZM31.52 26.6 31.11 30.13H23.39C27.26 28.39 30.84 26.17 33.85 23.57C36.38 26.24 39.74 28.55 43.36 30.13H35.24L35.64 26.6ZM26.42 12.15 26.08 15.09H19.98L19.56 18.72H25.66L25.29 21.92H29.29L29.66 18.72H33.62L34.03 15.09H30.07L30.41 12.15ZM35.49 15.05 35.07 18.68H39.49L39.12 21.92H43.11L43.49 18.68H49.33L49.75 15.05H43.9L44.24 12.15H40.25L39.91 15.05ZM55.52 19.42 55.18 22.35H65.71L66.04 19.42ZM54.31 24.17 53.96 27.17H65.68L66.02 24.17ZM69.7 11.2 69.26 14.96H79.62L78.83 21.89H68.56L67.07 34.83C66.59 39.02 67.71 40.17 71.8 40.17C72.66 40.17 76.33 40.17 77.25 40.17C80.98 40.17 82.25 38.56 83.38 33.08C82.32 32.81 80.68 32.16 79.9 31.5C79.22 35.65 78.87 36.45 77.38 36.45C76.49 36.45 73.45 36.45 72.73 36.45C71.14 36.45 70.91 36.21 71.07 34.8L72.12 25.65H78.39L78.2 27.3H82.16L84.02 11.2ZM58.45 10.87C59.15 11.96 59.84 13.41 60.2 14.53H54.43L54.07 17.64H67.87L68.22 14.53H61.59L63.87 13.38C63.54 12.22 62.68 10.54 61.76 9.32ZM54.27 28.86 52.95 40.31H56.38L56.53 39.02H63.75L64.92 28.86ZM57.34 31.99H61.06L60.62 35.85H56.89ZM90.12 24.55 88.67 37.16H111.47L111.27 38.94H115.69L117.35 24.55H112.93L111.93 33.2H104.9L106.1 22.8H116.23L117.62 10.75H113.19L112.25 18.97H106.54L107.81 7.98H103.42L102.15 18.97H96.67L97.62 10.79H93.42L92.04 22.8H101.71L100.51 33.2H93.58L94.58 24.55ZM129.67 11.88C128.52 13.3 126.72 14.88 124.3 16.07C124.91 16.5 125.76 17.45 126.14 18.15L127.46 17.32C128.1 17.75 128.76 18.31 129.3 18.81C127.76 19.57 126.11 20.16 124.51 20.59C125.07 21.18 125.83 22.27 126.15 23C131.34 21.41 136.74 18.38 139.69 13.69L137.65 12.54L137.04 12.67H134.93L135.05 11.61H140.43L140.7 9.27H135.32L135.47 7.95H132.14L131.64 12.24ZM128.41 38.87C129.24 38.51 130.56 38.24 138.62 37.29C138.67 36.63 138.83 35.47 139.01 34.55C142.85 35.84 147.19 37.68 149.44 39.07L151.58 36.79C150.69 36.26 149.5 35.7 148.18 35.14C149.32 34.42 150.51 33.56 151.62 32.77L149.08 31.02L147.65 32.3L148.39 25.87C149.71 26.4 151.05 26.86 152.32 27.22C152.88 26.36 154.03 25.04 154.83 24.38C150.16 23.36 144.66 21.25 141.49 19L142.3 18.28C142.57 18.81 142.84 19.34 142.99 19.73C144.43 19.24 145.79 18.61 147.1 17.82C148.79 18.94 150.28 20.06 151.22 21.02L153.91 18.58C152.96 17.68 151.56 16.7 150.02 15.7C151.82 14.15 153.33 12.21 154.42 9.9L152.34 9.01L151.7 9.11H141.77L141.46 11.78H149.65C148.96 12.6 148.14 13.39 147.24 14.09C145.9 13.33 144.53 12.67 143.31 12.11L140.88 14.29C141.91 14.78 143 15.34 144.08 15.97C143.21 16.4 142.31 16.76 141.39 17.02L141.85 17.62L139.86 16.53C136.16 20.29 129.53 23.13 123.55 24.62C124.22 25.41 124.97 26.59 125.3 27.49C126.8 27.02 128.28 26.53 129.77 25.93L128.83 34.05C128.69 35.34 128.1 35.87 127.54 36.13C127.94 36.69 128.34 38.08 128.41 38.87ZM130.52 14.81H135.07C134.18 15.74 133.09 16.6 131.87 17.39C131.25 16.83 130.36 16.17 129.56 15.67ZM147.17 32.7 145.47 34.05C144.17 33.56 142.87 33.1 141.63 32.7ZM144.19 29.66 144.07 30.65H133.02L133.13 29.66ZM144.36 28.18H133.3L133.41 27.22H144.47ZM146.72 25.18H131.57C132.82 24.62 134.05 24.02 135.21 23.39L135.08 24.48H143.14L143.25 23.46C144.37 24.09 145.53 24.65 146.72 25.18ZM137.32 34.02 138.69 34.45 132.51 35.08 132.78 32.7H138.62ZM139.23 20.85C139.99 21.45 140.81 22.01 141.74 22.57H136.62C137.51 22.04 138.37 21.45 139.23 20.85Z'),new Path2D('M170.18 10.24C169.51 11.13 168.65 12.06 167.72 12.98C166.98 11.96 166.04 10.94 164.93 9.95L161.8 12.19C163.06 13.31 164.02 14.43 164.7 15.66C163 17.01 161.2 18.26 159.55 19.12C160.24 20.01 161.01 21.63 161.39 22.65C162.89 21.66 164.52 20.41 166.13 19.05C166.4 20.08 166.54 21.17 166.61 22.29C164.6 25.16 161.43 28.03 158.66 29.48C159.32 30.31 160.13 31.83 160.49 32.78C162.41 31.53 164.47 29.68 166.32 27.7C165.85 31.46 165.21 34.5 164.44 35.42C164.13 35.79 163.82 35.95 163.28 36.02C162.55 36.08 161.26 36.12 159.49 35.98C160.08 37.14 160.31 38.59 160.19 39.91C161.93 40.01 163.42 39.98 164.81 39.65C165.66 39.45 166.47 38.99 167.08 38.29C168.87 36.25 169.73 31.86 170.25 27.37C170.71 23.41 170.81 19.62 169.38 16.05C170.72 14.73 171.92 13.41 172.89 12.16ZM172.54 23.25 172.11 26.97H178.25L177.27 35.45H169.19L168.76 39.18H188.13L188.56 35.45H181.37L182.34 26.97H188.71L189.14 23.25H182.77L183.65 15.62H190.31L190.74 11.89H173.42L172.99 15.62H179.56L178.68 23.25ZM205.79 27.73H210.05L209.85 29.44H205.59ZM206.28 23.53H210.53L210.34 25.22H206.08ZM194.33 23.5C195.98 24.66 198.06 26.41 199.02 27.53L201.79 24.69C200.76 23.57 198.57 21.98 196.97 20.96ZM192.97 41.02 196.26 42.87C197.94 39.47 199.73 35.38 201.19 31.59L198.28 29.67C196.65 33.76 194.52 38.25 192.97 41.02ZM196.42 14.86C197.92 16.11 199.75 17.99 200.53 19.24L203.53 16.67L203.27 18.95H207.23L207.01 20.86H203.41L202.12 32.08H205.72L205.48 34.13H200.96L200.56 37.59H205.09L204.44 43.17H208.04L208.68 37.59H212.38C211.83 38.88 211.17 40.1 210.32 41.16C211.06 41.55 212.46 42.64 212.98 43.27C215.33 40.3 216.65 36.04 217.44 32.02H220.31L219.55 38.65C219.5 39.11 219.35 39.24 218.95 39.24C218.56 39.24 217.37 39.28 216.25 39.21C216.6 40.2 216.82 41.98 216.81 42.97C218.85 42.97 220.25 42.87 221.38 42.25C222.44 41.62 222.83 40.5 223.04 38.75L225.96 13.34H216.33L214.77 26.83C214.42 29.87 213.92 33.4 212.76 36.6L213.04 34.13H209.08L209.32 32.08H212.81L214.11 20.86H210.61L210.83 18.95H214.69L215.08 15.58H211.22L211.59 12.31H208L207.62 15.58H203.66L203.54 16.6C202.66 15.38 200.74 13.7 199.26 12.51ZM222.06 16.87 221.6 20.86H218.92L219.38 16.87ZM221.19 24.39 220.72 28.48H218.01L218.24 26.83L218.52 24.39Z')];
+const words=english?englishWords():[new Path2D('M33.9 18.55C30.38 22.71 24.03 26.34 17.38 28.48C18.09 29.21 19.09 30.83 19.51 31.72L21.76 30.83L21.43 33.67H27.54C24.77 36.5 20.99 38.98 17.18 40.53C18.1 41.12 19.63 42.44 20.34 43.2C23.73 41.49 27.43 38.95 30.44 35.98L29.61 43.17H33.74L34.57 35.91C37.56 38.32 40.84 41.12 42.5 43L45.9 40.17C44.12 38.38 40.88 35.84 38 33.67H43.87L44.24 30.5C44.9 30.76 45.56 31.03 46.23 31.22C46.91 30.2 48.32 28.55 49.35 27.69C44.38 26.44 39.29 23.86 36.46 20.96L37.22 20.1ZM31.52 26.6 31.11 30.13H23.39C27.26 28.39 30.84 26.17 33.85 23.57C36.38 26.24 39.74 28.55 43.36 30.13H35.24L35.64 26.6ZM26.42 12.15 26.08 15.09H19.98L19.56 18.72H25.66L25.29 21.92H29.29L29.66 18.72H33.62L34.03 15.09H30.07L30.41 12.15ZM35.49 15.05 35.07 18.68H39.49L39.12 21.92H43.11L43.49 18.68H49.33L49.75 15.05H43.9L44.24 12.15H40.25L39.91 15.05ZM55.52 19.42 55.18 22.35H65.71L66.04 19.42ZM54.31 24.17 53.96 27.17H65.68L66.02 24.17ZM69.7 11.2 69.26 14.96H79.62L78.83 21.89H68.56L67.07 34.83C66.59 39.02 67.71 40.17 71.8 40.17C72.66 40.17 76.33 40.17 77.25 40.17C80.98 40.17 82.25 38.56 83.38 33.08C82.32 32.81 80.68 32.16 79.9 31.5C79.22 35.65 78.87 36.45 77.38 36.45C76.49 36.45 73.45 36.45 72.73 36.45C71.14 36.45 70.91 36.21 71.07 34.8L72.12 25.65H78.39L78.2 27.3H82.16L84.02 11.2ZM58.45 10.87C59.15 11.96 59.84 13.41 60.2 14.53H54.43L54.07 17.64H67.87L68.22 14.53H61.59L63.87 13.38C63.54 12.22 62.68 10.54 61.76 9.32ZM54.27 28.86 52.95 40.31H56.38L56.53 39.02H63.75L64.92 28.86ZM57.34 31.99H61.06L60.62 35.85H56.89ZM90.12 24.55 88.67 37.16H111.47L111.27 38.94H115.69L117.35 24.55H112.93L111.93 33.2H104.9L106.1 22.8H116.23L117.62 10.75H113.19L112.25 18.97H106.54L107.81 7.98H103.42L102.15 18.97H96.67L97.62 10.79H93.42L92.04 22.8H101.71L100.51 33.2H93.58L94.58 24.55ZM129.67 11.88C128.52 13.3 126.72 14.88 124.3 16.07C124.91 16.5 125.76 17.45 126.14 18.15L127.46 17.32C128.1 17.75 128.76 18.31 129.3 18.81C127.76 19.57 126.11 20.16 124.51 20.59C125.07 21.18 125.83 22.27 126.15 23C131.34 21.41 136.74 18.38 139.69 13.69L137.65 12.54L137.04 12.67H134.93L135.05 11.61H140.43L140.7 9.27H135.32L135.47 7.95H132.14L131.64 12.24ZM128.41 38.87C129.24 38.51 130.56 38.24 138.62 37.29C138.67 36.63 138.83 35.47 139.01 34.55C142.85 35.84 147.19 37.68 149.44 39.07L151.58 36.79C150.69 36.26 149.5 35.7 148.18 35.14C149.32 34.42 150.51 33.56 151.62 32.77L149.08 31.02L147.65 32.3L148.39 25.87C149.71 26.4 151.05 26.86 152.32 27.22C152.88 26.36 154.03 25.04 154.83 24.38C150.16 23.36 144.66 21.25 141.49 19L142.3 18.28C142.57 18.81 142.84 19.34 142.99 19.73C144.43 19.24 145.79 18.61 147.1 17.82C148.79 18.94 150.28 20.06 151.22 21.02L153.91 18.58C152.96 17.68 151.56 16.7 150.02 15.7C151.82 14.15 153.33 12.21 154.42 9.9L152.34 9.01L151.7 9.11H141.77L141.46 11.78H149.65C148.96 12.6 148.14 13.39 147.24 14.09C145.9 13.33 144.53 12.67 143.31 12.11L140.88 14.29C141.91 14.78 143 15.34 144.08 15.97C143.21 16.4 142.31 16.76 141.39 17.02L141.85 17.62L139.86 16.53C136.16 20.29 129.53 23.13 123.55 24.62C124.22 25.41 124.97 26.59 125.3 27.49C126.8 27.02 128.28 26.53 129.77 25.93L128.83 34.05C128.69 35.34 128.1 35.87 127.54 36.13C127.94 36.69 128.34 38.08 128.41 38.87ZM130.52 14.81H135.07C134.18 15.74 133.09 16.6 131.87 17.39C131.25 16.83 130.36 16.17 129.56 15.67ZM147.17 32.7 145.47 34.05C144.17 33.56 142.87 33.1 141.63 32.7ZM144.19 29.66 144.07 30.65H133.02L133.13 29.66ZM144.36 28.18H133.3L133.41 27.22H144.47ZM146.72 25.18H131.57C132.82 24.62 134.05 24.02 135.21 23.39L135.08 24.48H143.14L143.25 23.46C144.37 24.09 145.53 24.65 146.72 25.18ZM137.32 34.02 138.69 34.45 132.51 35.08 132.78 32.7H138.62ZM139.23 20.85C139.99 21.45 140.81 22.01 141.74 22.57H136.62C137.51 22.04 138.37 21.45 139.23 20.85Z'),new Path2D('M170.18 10.24C169.51 11.13 168.65 12.06 167.72 12.98C166.98 11.96 166.04 10.94 164.93 9.95L161.8 12.19C163.06 13.31 164.02 14.43 164.7 15.66C163 17.01 161.2 18.26 159.55 19.12C160.24 20.01 161.01 21.63 161.39 22.65C162.89 21.66 164.52 20.41 166.13 19.05C166.4 20.08 166.54 21.17 166.61 22.29C164.6 25.16 161.43 28.03 158.66 29.48C159.32 30.31 160.13 31.83 160.49 32.78C162.41 31.53 164.47 29.68 166.32 27.7C165.85 31.46 165.21 34.5 164.44 35.42C164.13 35.79 163.82 35.95 163.28 36.02C162.55 36.08 161.26 36.12 159.49 35.98C160.08 37.14 160.31 38.59 160.19 39.91C161.93 40.01 163.42 39.98 164.81 39.65C165.66 39.45 166.47 38.99 167.08 38.29C168.87 36.25 169.73 31.86 170.25 27.37C170.71 23.41 170.81 19.62 169.38 16.05C170.72 14.73 171.92 13.41 172.89 12.16ZM172.54 23.25 172.11 26.97H178.25L177.27 35.45H169.19L168.76 39.18H188.13L188.56 35.45H181.37L182.34 26.97H188.71L189.14 23.25H182.77L183.65 15.62H190.31L190.74 11.89H173.42L172.99 15.62H179.56L178.68 23.25ZM205.79 27.73H210.05L209.85 29.44H205.59ZM206.28 23.53H210.53L210.34 25.22H206.08ZM194.33 23.5C195.98 24.66 198.06 26.41 199.02 27.53L201.79 24.69C200.76 23.57 198.57 21.98 196.97 20.96ZM192.97 41.02 196.26 42.87C197.94 39.47 199.73 35.38 201.19 31.59L198.28 29.67C196.65 33.76 194.52 38.25 192.97 41.02ZM196.42 14.86C197.92 16.11 199.75 17.99 200.53 19.24L203.53 16.67L203.27 18.95H207.23L207.01 20.86H203.41L202.12 32.08H205.72L205.48 34.13H200.96L200.56 37.59H205.09L204.44 43.17H208.04L208.68 37.59H212.38C211.83 38.88 211.17 40.1 210.32 41.16C211.06 41.55 212.46 42.64 212.98 43.27C215.33 40.3 216.65 36.04 217.44 32.02H220.31L219.55 38.65C219.5 39.11 219.35 39.24 218.95 39.24C218.56 39.24 217.37 39.28 216.25 39.21C216.6 40.2 216.82 41.98 216.81 42.97C218.85 42.97 220.25 42.87 221.38 42.25C222.44 41.62 222.83 40.5 223.04 38.75L225.96 13.34H216.33L214.77 26.83C214.42 29.87 213.92 33.4 212.76 36.6L213.04 34.13H209.08L209.32 32.08H212.81L214.11 20.86H210.61L210.83 18.95H214.69L215.08 15.58H211.22L211.59 12.31H208L207.62 15.58H203.66L203.54 16.6C202.66 15.38 200.74 13.7 199.26 12.51ZM222.06 16.87 221.6 20.86H218.92L219.38 16.87ZM221.19 24.39 220.72 28.48H218.01L218.24 26.83L218.52 24.39Z')];
 
 g.lineJoin='round';g.lineCap='round';
 function outline(color,sz,n){
@@ -668,6 +834,28 @@ for(const sign of [1,-1]){
  poly(flip([[44,64],[44,71],[54,63]]),ink);
 }
 block(42,46,158,20,ink); block(44,48,154,16,'#ce2930');block(44,48,154,2,'#ff6a36');block(44,62,154,2,'#931d31');
+if(english){
+ // A larger four-letter ribbon with paired speed lines and gold pixel stars.
+ const pixels={R:[62,51,51,62,54,51,51],U:[51,51,51,51,51,51,30],S:[31,48,48,30,3,3,62],H:[51,51,51,63,51,51,51]};
+ let start=90;
+ for(const letter of 'RUSH'){
+  for(const [j,row] of pixels[letter].entries()){
+   for(let b=0;b<6;b++)if(row&(32>>b)){
+    const xx=start+2*b+(j<3?1:0);
+    block(xx,51+j*1.5,2,2,'#851d2b');
+    block(xx,50+j*1.5,2,1.55,'#fff6cd');
+   }
+  }
+  start+=16;
+ }
+ for(const side of [1,-1]){
+  const stripe=(x,y,w,h,color)=>block(side===1?x:242-x-w,y,w,h,color);
+  for(let j=0;j<3;j++)stripe(49+j*4,52+j*3,22-j*4,1.5,'#ffbd4c');
+  for(let y=-4;y<=4;y++)stripe(76+Math.abs(y),55+y,9-2*Math.abs(y),1,'#ffde51');
+  stripe(79,54,3,3,'#fff9de');
+ }
+ return;
+}
 const latin={C:[15,16,16,16,16,16,15],H:[17,17,17,31,17,17,17],A:[14,17,17,31,17,17,17],N:[17,25,25,21,19,19,17],T:[31,4,4,4,4,4,4],E:[31,16,16,30,16,16,31],G:[15,16,16,23,17,17,15],R:[30,17,17,30,20,18,17],U:[17,17,17,17,17,17,14],S:[15,16,16,14,1,1,30]};
 let x=61;for(const ch of 'CHA CHAAN TENG RUSH'){
  if(ch===' '){x+=4;continue}
@@ -676,6 +864,8 @@ let x=61;for(const ch of 'CHA CHAAN TENG RUSH'){
  }});x+=7;
 }
 for(const x of [52,189])for(let y=-3;y<=3;y++)block(x-3+Math.abs(y),55+y,7-2*Math.abs(y),1,'#ffdd45');
+};
+window.paintSign(false);
 })();
 
 </script>
@@ -1961,6 +2151,94 @@ window.TeaLines={"pet1":["喵！摸多兩下要加錢㗎！",2458,"SUQzBAAAAAAAI
 
 </script>
 <script>
+/* language.js */
+// Original Cantonese names remain the keys for artwork, stamps and saved scores.
+window.TeaEnglish = Object.freeze({
+ dishes: {
+  "干炒牛河": ["Beef Chow Fun", "Smoky wok-fried rice noodles with beef"],
+  "叉燒飯": ["Char Siu Rice", "Juicy slices of barbecued pork on rice"],
+  "菠蘿油": ["Buttered Pineapple Bun", "A thick pat of butter in a crisp bun"],
+  "蛋撻": ["Egg Tart", "Flaky pastry fresh from the oven"],
+  "西多士": ["HK French Toast", "Peanut butter inside, syrup on top"],
+  "腸粉": ["Rice Noodle Rolls", "Silky rolls with a mix of sauces"],
+  "沙嗲牛肉麵": ["Satay Beef Noodles", "Instant noodles in rich satay sauce"],
+  "餐肉煎蛋飯": ["Luncheon Meat & Eggs", "Two fried eggs over rice with soy sauce"],
+  "奶醬多": ["Peanut Butter Toast", "Crisp toast with sweet condensed milk"],
+  "蝦餃燒賣": ["Har Gow & Siu Mai", "Steamed dim sum with shrimp dumplings"],
+  "焗豬扒飯": ["Baked Pork Chop Rice", "Tomato sauce under a golden cheese crust"],
+  "公司三文治": ["Club Sandwich", "Three layers of toast, crusts cut off"],
+  "五香肉丁麵": ["Spiced Pork Noodles", "Five-spice pork cubes and two fried eggs"],
+  "火腿通粉": ["Ham Macaroni Soup", "A breakfast favourite in clear broth"],
+  "揚州炒飯": ["Yangzhou Fried Rice", "Fluffy rice with shrimp and roast pork"],
+  "星洲炒米": ["Singapore Noodles", "Thin rice noodles with a mild curry kick"],
+  "羅宋湯意粉": ["Spaghetti in Borscht", "A hearty bowl of Hong Kong red soup"],
+  "雞扒撈丁": ["Chicken Noodles", "Crispy chicken and sesame oil noodles"],
+  "瑞士雞翼飯": ["Chicken Wings & Rice", "Tender wings in sweet soy sauce"],
+  "滑蛋蝦仁飯": ["Shrimp & Egg Rice", "Silky scrambled eggs and plump shrimp"],
+  "鮮牛肉通粉": ["Beef Macaroni Soup", "Tender sliced beef in a breakfast soup"],
+  "炸雞髀薯條": ["Fried Chicken & Chips", "A crispy drumstick for afternoon tea"],
+  "豬扒包": ["Pork Chop Bun", "A thick pan-fried chop in a crusty roll"],
+  "魚蛋燒賣": ["Fish Balls & Siu Mai", "Street snacks with sweet soy and chilli"],
+  "凍檸茶": ["Iced Lemon Tea", "Less sugar, less ice. Mash that lemon!"],
+  "絲襪奶茶": ["Hong Kong Milk Tea", "Strong, silky tea poured through cloth"],
+  "紅豆冰": ["Red Bean Ice", "Whole red beans with evaporated milk"],
+  "檸樂煲薑": ["Hot Ginger Cola", "Simmered with lemon for a warming sip"],
+  "鴛鴦": ["Coffee & Milk Tea", "Yuenyeung, Hong Kong’s signature blend"],
+  "燉奶": ["Steamed Milk Pudding", "Silky layers of delicate milk custard"],
+  "凍阿華田": ["Iced Ovaltine", "A childhood favourite with cocoa malt"],
+  "咸檸七": ["Salted Lime 7UP", "A fizzy, tangy Hong Kong refresher"],
+  "杏仁霜": ["Almond Cream", "Rich, fragrant and served warm"],
+  "楊枝甘露": ["Mango Pomelo Sago", "A chilled mango dessert with sago pearls"],
+  "紅豆沙": ["Sweet Red Bean Soup", "Slow-cooked with dried tangerine peel"],
+  "滾水蛋": ["Hot Egg Drink", "An egg in hot water, the old-school way"],
+  "凍好立克": ["Iced Horlicks", "A creamy malted milk classic"],
+  "熱朱古力": ["Hot Chocolate", "A cup of rich cocoa to warm you up"],
+  "菠蘿冰": ["Pineapple Ice", "Chilled pineapple chunks over ice"],
+  "雜果賓治": ["Fruit Punch", "A colourful mix of fresh fruit"],
+  "黑牛": ["Cola Float", "Cola topped with chocolate ice cream"],
+  "白雪公主": ["Sprite Float", "Sprite with vanilla ice cream"],
+  "凍檸蜜": ["Iced Honey Lemon", "A soothing blend of honey and lemon"],
+  "檸檬利賓納": ["Lemon Ribena", "Sweet blackcurrant with a lemon tang"],
+  "芝麻糊": ["Black Sesame Soup", "A rich, stone-ground sweet soup"],
+  "豆腐花": ["Tofu Pudding", "Silky tofu with brown sugar and ginger"]
+},
+ captions: {
+  pet1:"Meow! Two more pats and I’m charging you!",
+  pet2:"I’m Ah Kam. I run this place!",
+  pet3:"Buy me fish balls and I’ll teach you!",
+  open:"Kitchen on the left, drinks on the right!",
+  one:"Nice! You’ve got skills!",
+  one2:"One order in and I can tell you’re a pro!",
+  three:"Your hands are faster than my mouth!",
+  three2:"You’re so good! Teach me?",
+  five:"Five in a row! You’re my hero!",
+  five2:"Five in a row! You get a raise!",
+  ten:"Ten in a row! The café is yours!",
+  ten2:"Ten in a row! Can I be your apprentice?",
+  star:"You’re the boss. I’ll wash the dishes!",
+  star2:"Every café on the street wants you!",
+  star3:"It’s official. You’re our star dish!",
+  pair:"A perfect pair! I mean you and me!",
+  pair2:"Both served! Give me a kiss!",
+  food:"How do you plan to drink that?",
+  food2:"Wake up! No woks at the drinks counter!",
+  drink:"Planning to stir-fry that?",
+  drink2:"The drinks are freezing over waiting for you!",
+  repeat:"What did left and right ever do to you?",
+  repeat2:"Even the wok knows its way around!",
+  drop:"I JUST finished bragging about you!",
+  save:"Found your way back! Nice one!",
+  best:"New record! Milk tea’s on me tonight!",
+  end:"Shift’s over! Time for milk tea!"
+ },
+ ranks: {
+  '茶記傳奇':'Café Legend','出餐之王':'Serving Champion','水吧大師傅':'Drinks Master',
+  '資深伙記':'Senior Server','樓面學徒':'Trainee Server','茶記新丁':'Café Rookie'
+ }
+});
+
+</script>
+<script>
 /* script.js */
 /* 茶記出餐狂潮 · 阿金的茶記
  * Browser-only, no trackers, external requests or account needed.
@@ -1987,6 +2265,94 @@ const star='<svg class="ico" aria-hidden="true"><use href="#star"/></svg>';
 const voice=window.AhKam,lines=window.TeaLines;
 prefs.voice=get('cha:voice')!=='off';
 voice.enable(prefs.voice);
+// Keep the deal, the clock and the audio independent of the display language.
+const en=window.TeaEnglish;
+const requestedLanguage=new URLSearchParams(location.search).get('lang');
+let english=requestedLanguage==='en'||(requestedLanguage!=='zh'&&get('cha:language')==='en');
+let bookIndex=0;
+const L=(zh,eng)=>english?eng:zh;
+const dishName=d=>L(d.name,en.dishes[d.name][0]);
+const dishDescription=d=>L(d.sub,en.dishes[d.name][1]);
+const caption=id=>L(lines[id][0],en.captions[id]);
+const rankName=g=>L(g.rank,en.ranks[g.rank]);
+const ordersText=n=>n+(n===1?' order':' orders');
+const pairText=n=>n+(n===1?' pair':' pairs');
+const scoreText=n=>pretty(n)+L(' 分',' pts');
+const voiceText=()=>prefs.voice&&!prefs.muted?L('關閉阿金配音','Mute Ah Kam'):L('開啟阿金配音','Turn on Ah Kam’s voice');
+const copyText=()=>shareEnabled?L('複製挑戰連結','Copy challenge'):L('複製戰績','Copy score');
+const translations=[
+ ['#voice span','貓聲','Voice'],
+ ['#start span','開工出餐','Start Shift'],
+ ['#daily span','每日挑戰','Daily Rush'],
+ ['#album span','茶記圖鑑','Menu Book'],
+ ['.counterHint span:first-of-type','限時 35 秒','35 seconds'],
+ ['.counterHint span:last-of-type','左送廚房　右送水吧','Kitchen left　 Drinks right'],
+ ['#stats div:nth-child(1) small','時間','Time'],
+ ['#stats div:nth-child(2) small','得分','Score'],
+ ['#stats div:nth-child(3) small','連擊','Streak'],
+ ['#kitchen span','廚房','Kitchen'],
+ ['#kitchen small','主食 · 點心','Meals & snacks'],
+ ['#cafe span','水吧','Drinks'],
+ ['#cafe small','特飲 · 甜品','Drinks & desserts']
+];
+function localise(){
+ document.documentElement.lang=L('zh-Hant-HK','en');
+ document.title=L('茶記出餐狂潮 · 中英雙語版','Cha Chaan Teng Rush · Ah Kam’s Café');
+ document.querySelector('meta[name=description]').content=L('35 秒挑戰港式茶記！同阿金師傅一齊左右分單、夾啱孖寶、解鎖 46 款茶記美食。','Run a Hong Kong café with Ah Kam. Sort orders, serve pairs and collect 46 dishes in 35-second shifts.');
+ for(const [selector,zh,eng] of translations)document.querySelector(selector).textContent=L(zh,eng);
+ for(const button of document.querySelectorAll('.language')){
+  button.querySelector('span').textContent=L('EN','中文');
+  button.lang=L('en','zh-Hant-HK');
+  button.title=L('Switch to English','切換至繁體中文');
+  button.setAttribute('aria-label',button.title);
+ }
+ for(const [selector,zh,eng] of [
+  ['h1','茶記出餐狂潮 · Cha Chaan Teng Rush','Cha Chaan Teng Rush'],
+  ['#pet','同阿金師傅打招呼','Say hello to Chef Ah Kam'],
+  ['#help','玩法說明','How to play'],['#pauseBtn','暫停','Pause'],
+  ['#game','茶餐廳出餐','Serve orders'],['#dismiss','關閉','Close']
+ ]){
+  const el=document.querySelector(selector);
+  el.setAttribute('aria-label',L(zh,eng));
+  if(el.hasAttribute('title'))el.title=L(zh,eng);
+ }
+ window.paintSign(english);
+ refreshSound();updateBest();
+ const greeting=$('hello');
+ if(greeting.dataset.line)greeting.textContent=caption(greeting.dataset.line);
+ else if(greeting.dataset.quiet)greeting.textContent=L('靜靜哋陪你出餐。','I’ll keep quiet for now.');
+ else resetPet();
+ if(game){
+  hud();renderTicket();
+  const talk=$('message');
+  if(talk.dataset.line)talk.textContent=caption(talk.dataset.line);
+ }
+ for(const marker of document.querySelectorAll('.float.error'))marker.textContent=L('−2 秒','−2 s');
+ const panel=$('panel');
+ if(!panel.open)return;
+ const top=$('paper').scrollTop;
+ const rerender={rules:()=>rules(true),daily:()=>daily(true),invite:respondToInvite,
+    book:drawBook,card:()=>inspectFood(bookIndex),pause:pausePanel,result:showResult};
+ rerender[panel.dataset.kind]?.();
+ $('paper').scrollTop=top;
+ $('panelLanguage').focus({preventScroll:true});
+ drawCat();
+}
+function switchLanguage(){
+ english=!english;
+ set('cha:language',english?'en':'zh');
+ // Keep handouts and challenge links in the language the player picked.
+ try{
+  if(location.protocol==='http:'||location.protocol==='https:'){
+   const url=new URL(location.href);
+   url.searchParams.set('lang',english?'en':'zh');
+   history.replaceState(history.state,'',url);
+  }
+ }catch{}
+ localise();
+}
+$('language').onclick=$('panelLanguage').onclick=switchLanguage;
+
 const lastLine={};
 let callout=null,queued=null,queueId=0,petIndex=0;
 function variant(group,list){
@@ -2020,7 +2386,7 @@ function speakLine(id,mood,priority=1,force=false){
  const box=$(view==='home'?'hello':view==='result'?'summaryLine':'message');
  if(!box)return;
  callout={id,priority,until:now+Math.max(1430,timing+60)};
- box.textContent=lines[id][0];box.dataset.emotion=mood;
+ box.dataset.line=id;delete box.dataset.quiet;box.textContent=caption(id);box.dataset.emotion=mood;
  voice.speak(id);react(mood,Math.max(1560,timing+200));
  if(view==='play'){
    const icon=$('feeling');
@@ -2070,21 +2436,21 @@ function animate(el,frames,duration){
 const pop=el=>animate(el,[{transform:'scale(.9)'},{transform:'scale(1.065)',offset:.55},{transform:'scale(1)'}],165);
 function updateBest(){
   if(game?.invite && view!=='home'){
-    $('bestCaption').textContent='對手分數';
+    $('bestCaption').textContent=L('對手分數','Rival');
     $('best').textContent=pretty(game.invite.points);
     return;
   }
   const isDaily=view!=='home'&&game?.daily;
-  $('bestCaption').textContent=isDaily?'今日最高':'最高分';
+  $('bestCaption').textContent=isDaily?L('今日最高','Today’s best'):L('最高分','Best');
   $('best').textContent=padded(getBest(isDaily?game.key:KEY));
 }
 function unlock(){if(!prefs.muted)snd.unlock()}
 function refreshSound(){
  $('soundIcon').setAttribute('href',prefs.muted?'#off':'#on');
- $('sound').setAttribute('aria-label',prefs.muted?'開啟全部聲音':'全部靜音');
- $('sound').title=prefs.muted?'開啟全部聲音':'全部靜音';
+ $('sound').title=prefs.muted?L('開啟全部聲音','Unmute all sounds'):L('全部靜音','Mute all sounds');
+ $('sound').setAttribute('aria-label',$('sound').title);
  const on=prefs.voice&&!prefs.muted;
- const label=on?'關閉貓聲，保留字幕':'開啟阿金粵語配音';
+ const label=on?L('關閉貓聲，保留字幕','Mute Ah Kam and keep subtitles'):L('開啟阿金粵語配音','Enable Ah Kam’s Cantonese voice');
  $('voice').setAttribute('aria-label',label);
  $('voice').title=label;
  $('voice').setAttribute('aria-pressed',String(on));
@@ -2104,11 +2470,12 @@ $('sound').onclick=()=>master(!prefs.muted);
 $('voice').onclick=()=>{
  toggleVoice();
  if(prefs.voice)pet();
- else{clickSound();clearTimeout(petId);$('hello').textContent='靜靜哋陪你出餐。'}
+ else{clickSound();clearTimeout(petId);delete $('hello').dataset.line;$('hello').dataset.quiet='yes';$('hello').textContent=L('靜靜哋陪你出餐。','I’ll keep quiet for now.')}
 };
 function clickSound(){unlock();snd.fx('button')}
 function resetPet(){
- clearTimeout(petId);$('hello').textContent=prefs.voice&&!prefs.muted?'撳我，聽我講嘢！':'撳我，睇我講咩！';
+ clearTimeout(petId);delete $('hello').dataset.line;delete $('hello').dataset.quiet;
+ $('hello').textContent=prefs.voice&&!prefs.muted?L('撳我，聽我講嘢！','Tap me to chat!'):L('撳我，睇我講咩！','Tap me to say hi!');
  $('hello').dataset.emotion='idle';
 }
 function pet(){
@@ -2147,18 +2514,19 @@ function dialog(kind,eyebrow,title,html){
  first.focus({preventScroll:true});
 }
 function respondToInvite(){
-  const match=/^#vs=([dc])-(\d{1,10})-(\d{1,8})$/.exec(location.hash);
-  if(!match||view!=='home')return;
-  const [,kind,raw,points]=match,seed=Number(raw),daily=kind==='d';
-  if(seed>4294967295 || (daily&&!/^20[0-9]{2}(0[1-9]|1[0-2])(0[1-9]|[12][0-9]|3[01])$/.test(raw)))return;
-  const invite={seed,points:Number(points)};
-  dialog('invite','VS · '+(daily?showDay(raw):'35 SEC'),'好友挑戰',
-    '<p>朋友喺呢疊單攞到</p><div class="totalScore">'+pretty(invite.points)+' 分</div>'+
-    '<p>一樣嘅餐單，一樣嘅 35 秒。<br>你可唔可以高分過佢？</p>'+
-    '<p class="tip">左邊廚房，右邊水吧。連啱 5 單雙倍分，<br>錯單扣 2 秒。孖寶 3 秒內送齊加 300 分。'+(daily?'<br>遇到盲單，睇圖先，1 秒後揭名。':'')+'</p>'+
-    btn('take','接受挑戰','raised full',true)+btn('quitInvite','返回主頁','link'));
-  $('take').onclick=()=>start(daily,invite);
-  $('quitInvite').onclick=home;
+ const match=/^#vs=([dc])-(\d{1,10})-(\d{1,8})$/.exec(location.hash);
+ if(!match||view!=='home')return;
+ const [,kind,raw,points]=match,seed=Number(raw),daily=kind==='d';
+ if(seed>4294967295 || (daily&&!/^20[0-9]{2}(0[1-9]|1[0-2])(0[1-9]|[12][0-9]|3[01])$/.test(raw)))return;
+ const invite={seed,points:Number(points)};
+ dialog('invite','VS · '+(daily?showDay(raw):'35 SEC'),L('好友挑戰','Friend Challenge'),
+   '<p>'+L('朋友喺呢疊單攞到','Your friend scored')+'</p><div class="totalScore">'+scoreText(invite.points)+'</div>'+
+   '<p>'+L('一樣嘅餐單，一樣嘅 35 秒。<br>你可唔可以高分過佢？','Same orders. Same 35 seconds.<br>Can you beat that score?')+'</p>'+
+   '<p class="tip">'+L('左邊廚房，右邊水吧。連啱 5 單雙倍分，<br>錯單扣 2 秒。孖寶 3 秒內送齊加 300 分。','Kitchen on the left, drinks on the right. Five in a row doubles your points. Mistakes cost 2 seconds. Serve a pair in 3 seconds for 300 extra points.')+
+   (daily?L('<br>遇到盲單，睇圖先，1 秒後揭名。',' Mystery orders reveal their names after 1 second.'):'')+'</p>'+
+   btn('take',L('接受挑戰','Take the challenge'),'raised full',true)+btn('quitInvite',L('返回主頁','Home'),'link'));
+ $('take').onclick=()=>start(daily,invite);
+ $('quitInvite').onclick=home;
 }
 function closePanel(){
  const kind=$('panel').dataset.kind;
@@ -2175,31 +2543,32 @@ $('panel').addEventListener('click',e=>{if(e.target===$('panel'))closePanel()});
 function btn(id,text,style='raised jade',focus=false){
  return '<button id="'+id+'" class="'+style+'" '+(focus?'data-autofocus':'')+'>'+text+'</button>';
 }
-function rules(){
- clickSound();
- dialog('rules','HOW TO PLAY','阿金教你分單',
- '<p>限時 <b>35 秒</b>，睇清楚餐單，揀啱出餐口！</p>'+
- '<div class="rule"><div><canvas id="ruleL"></canvas><strong>左邊 · 廚房</strong><small>主食同點心<br>菠蘿油、蛋撻</small></div><div><canvas id="ruleR"></canvas><strong>右邊 · 水吧</strong><small>特飲同甜品<br>凍檸茶、燉奶</small></div></div>'+
- '<p class="tip left">點選兩邊、左右撥張單，或者用方向鍵同 A / D。第一單出手先開始計時。</p>'+
- '<p class="tip left"><b>連啱 5 單</b> 開始雙倍計分。送錯扣 2 秒，斷連擊，同一張單要再送。</p>'+
- '<p class="tip left"><b>孖寶單</b> 出現後，3 秒內連續送啱兩張單，額外賺 300 分！</p>'+
- btn('go','開工出餐','raised full',true)+btn('practice','先睇茶記圖鑑','link'));
+function rules(redraw=false){
+ if(redraw!==true)clickSound();
+ dialog('rules','HOW TO PLAY',L('阿金教你分單','Ah Kam’s Guide'),
+ '<p>'+L('限時 <b>35 秒</b>，睇清楚餐單，揀啱出餐口！','You have <b>35 seconds</b> to send each order to the right station.')+'</p>'+
+ '<div class="rule"><div><canvas id="ruleL"></canvas><strong>'+L('左邊 · 廚房','Left · Kitchen')+'</strong><small>'+L('主食同點心<br>菠蘿油、蛋撻','Meals & snacks<br>Buns, egg tarts')+'</small></div><div><canvas id="ruleR"></canvas><strong>'+L('右邊 · 水吧','Right · Drinks')+'</strong><small>'+L('特飲同甜品<br>凍檸茶、燉奶','Drinks & desserts<br>Iced tea, pudding')+'</small></div></div>'+
+ '<p class="tip left">'+L('點選兩邊、左右撥張單，或者用方向鍵同 A / D。第一單出手先開始計時。','Tap a station, swipe the ticket, or use the arrow keys or A / D. Your first move starts the clock.')+'</p>'+
+ '<p class="tip left">'+L('<b>連啱 5 單</b> 開始雙倍計分。送錯扣 2 秒，斷連擊，同一張單要再送。','Get <b>5 in a row</b> for double points. A mistake breaks your streak and costs 2 seconds. Try the same order again.')+'</p>'+
+ '<p class="tip left">'+L('<b>孖寶單</b> 出現後，3 秒內連續送啱兩張單，額外賺 300 分！','When a <b>pair</b> appears, serve both orders correctly in 3 seconds for 300 extra points!')+'</p>'+
+ btn('go',L('開工出餐','Start Shift'),'raised full',true)+btn('practice',L('先睇茶記圖鑑','Browse the menu first'),'link'));
  drawDish($('ruleL'),'菠蘿油');drawDish($('ruleR'),'凍檸茶');
  $('go').onclick=()=>start(false);$('practice').onclick=()=>openBook('home');
 }
 $('help').onclick=rules;
 function goals(g){
- const stats=[['出餐 15 單',g?.index>=15],['10 連擊',g?.max>=10],['孖寶 2 組',g?.pairs>=2]];
+ const stats=[[L('出餐 15 單','15 orders'),g?.index>=15],[L('10 連擊','10 in a row'),g?.max>=10],[L('孖寶 2 組','2 pairs'),g?.pairs>=2]];
  return '<div class="targets">'+stats.map(([label,met])=>'<span class="'+(met?'met':'')+'">'+star+label+'</span>').join('')+'</div>';
 }
-function daily(){
- clickSound();const date=day();
- dialog('daily','DAILY RUSH · '+showDay(date),'每日挑戰',
- '<p>全城同一疊單，香港時間午夜換新。<br>35 秒內，你可以攞到幾多粒星？</p>'+
- goals(null)+'<p class="tip">每逢第 4 單係<b>估估吓盲單</b>。先睇圖分單，等 1 秒先揭名。孖寶單除外。</p>'+
- '<p class="tip">同平時一樣，左送廚房，右送水吧。<br>連啱 5 單分數翻倍，送錯扣 2 秒。</p>'+
- '<p>今日最高分　<b>'+pretty(getBest(dailyKey(date)))+'</b></p>'+
- btn('go','接受挑戰','raised full',true));
+function daily(redraw=false){
+ if(redraw!==true)clickSound();
+ const date=day();
+ dialog('daily','DAILY RUSH · '+showDay(date),L('每日挑戰','Daily Challenge'),
+ '<p>'+L('全城同一疊單，香港時間午夜換新。<br>35 秒內，你可以攞到幾多粒星？','Everyone gets the same orders until midnight in Hong Kong. How many stars can you earn in 35 seconds?')+'</p>'+
+ goals(null)+'<p class="tip">'+L('每逢第 4 單係<b>估估吓盲單</b>。先睇圖分單，等 1 秒先揭名。孖寶單除外。','Every fourth ticket is a <b>mystery order</b> unless it’s part of a pair. Use the picture or wait 1 second for the name.')+'</p>'+
+ '<p class="tip">'+L('同平時一樣，左送廚房，右送水吧。<br>連啱 5 單分數翻倍，送錯扣 2 秒。','Left for the kitchen, right for drinks. Five in a row doubles your points. Mistakes cost 2 seconds.')+'</p>'+
+ '<p>'+L('今日最高分　','Today’s best　')+'<b>'+pretty(getBest(dailyKey(date)))+'</b></p>'+
+ btn('go',L('接受挑戰','Take the challenge'),'raised full',true));
  $('go').onclick=()=>start(true);
 }
 $('daily').onclick=daily;
@@ -2207,10 +2576,10 @@ function openBook(from){
  clickSound();backTo=from;bookFilter='food';bookPage=0;drawBook();
 }
 function drawBook(){
- dialog('book','CHA CHAAN TENG · MENU','茶記圖鑑 '+known.size+' / 46',
- '<div class="filters"><button id="foodFilter">廚房</button><button id="drinkFilter">水吧</button></div>'+
+ dialog('book','CHA CHAAN TENG · MENU',L('茶記圖鑑 ','Menu Book ')+known.size+' / 46',
+ '<div class="filters"><button id="foodFilter">'+L('廚房','Kitchen')+'</button><button id="drinkFilter">'+L('水吧','Drinks')+'</button></div>'+
  '<div class="gallery" id="gallery"></div><p id="dishText" class="tip" aria-live="polite"></p>'+
- '<div class="pages">'+btn('prevPage','上一頁')+'<span id="page"></span>'+btn('nextPage','下一頁')+'</div>');
+ '<div class="pages">'+btn('prevPage',L('上一頁','Previous'))+'<span id="page"></span>'+btn('nextPage',L('下一頁','Next'))+'</div>');
  for(const key of ['food','drink'])$(key+'Filter').onclick=()=>{clickSound();bookFilter=key;bookPage=0;gallery()};
  $('prevPage').onclick=()=>{clickSound();bookPage--;gallery()};
  $('nextPage').onclick=()=>{clickSound();bookPage++;gallery()};gallery();
@@ -2223,11 +2592,11 @@ function gallery(){
   $(key+'Filter').setAttribute('aria-pressed',String(key===bookFilter));
  }
  $('gallery').replaceChildren();$('page').textContent=(bookPage+1)+' / '+count;
- $('dishText').textContent=known.size===46?'餐牌集齊！你係茶記通！':'撳餐點放大睇。送啱一單就可以集印！';
+ $('dishText').textContent=known.size===46?L('餐牌集齊！你係茶記通！','All 46 stamps! You know this café inside out!'):L('撳餐點放大睇。送啱一單就可以集印！','Tap an item for a closer look. Serve it correctly to earn a stamp!');
  for(const d of items.slice(bookPage*n,(bookPage+1)*n)){
   const el=document.createElement('button'),c=document.createElement('canvas');
-  el.classList.toggle('unknown',!known.has(d.name));el.append(c,d.name);
-  el.setAttribute('aria-label',d.name+'，'+(known.has(d.name)?'已收集':'未收集'));
+  el.classList.toggle('unknown',!known.has(d.name));el.append(c,dishName(d));
+  el.setAttribute('aria-label',dishName(d)+L('，',', ')+(known.has(d.name)?L('已收集','collected'):L('未收集','not collected')));
   drawDish(c,d.name);
   if(known.has(d.name)){
    const stamp=document.createElement('i');stamp.textContent='✓';stamp.setAttribute('aria-hidden','true');el.append(stamp);
@@ -2239,11 +2608,11 @@ function gallery(){
 function inspectFood(index){
  const items=menu.filter(d=>d.category===bookFilter);
  index=(index+items.length)%items.length;
- const item=items[index];bookPage=Math.floor(index/12);
- const group=bookFilter==='food'?'廚房 · 主食點心':'水吧 · 特飲甜品';
- dialog('card',group,item.name,'<canvas id="bigDish"></canvas><p>'+item.sub+'</p>'+
- '<p class="collection">'+(known.has(item.name)?'已集印':'送啱呢款就可以集印')+'　'+(index+1)+' / '+items.length+'</p>'+
- '<div class="pair">'+btn('lastDish','上一款')+btn('moreDish','下一款')+'</div>'+btn('toGallery','返回圖鑑','link'));
+ bookIndex=index;const item=items[index];bookPage=Math.floor(index/12);
+ const group=bookFilter==='food'?L('廚房 · 主食點心','Kitchen · Meals & snacks'):L('水吧 · 特飲甜品','Drinks & desserts');
+ dialog('card',group,dishName(item),'<canvas id="bigDish"></canvas><p>'+dishDescription(item)+'</p>'+
+ '<p class="collection">'+(known.has(item.name)?L('已集印','Collected'):L('送啱呢款就可以集印','Serve to collect'))+'　'+(index+1)+' / '+items.length+'</p>'+
+ '<div class="pair">'+btn('lastDish',L('上一款','Previous'))+btn('moreDish',L('下一款','Next'))+'</div>'+btn('toGallery',L('返回圖鑑','Back to menu'),'link'));
  drawDish($('bigDish'),item.name);
  $('lastDish').onclick=()=>inspectFood(index-1);$('moreDish').onclick=()=>inspectFood(index+1);
  $('toGallery').onclick=drawBook;
@@ -2258,7 +2627,6 @@ function start(isDaily,invite=null){
  $('effects').replaceChildren();$('flying').replaceChildren();$('ticket').getAnimations().forEach(a=>a.cancel());
  showState('play');updateBest();react('idle',0);hud();order();clock();
  speakLine('open','idle',1,true);
- $('howto').textContent='撥餐單或點兩邊，出手先計時';
  document.activeElement?.blur();
  snd.mode('stop');snd.fx('start');
  raf=requestAnimationFrame(loop);
@@ -2268,11 +2636,14 @@ function pause(){
  if(view!=='play')return;
  advance(performance.now());if(view!=='play')return;
  view='pause';release();snd.mode('stop');cancelAnimationFrame(raf);
- dialog('pause','BREAK TIME','飲啖茶先',
-  '<p>仲有 <b>'+(game.time/1000).toFixed(1)+'</b> 秒，已經出咗 '+game.index+' 單。</p>'+
-  btn('continue','繼續出餐','raised full',true)+
-  '<div class="pair">'+btn('again','重新開始')+btn('exit','返回主頁')+'</div>'+btn('pauseVoice',prefs.voice&&!prefs.muted?'關閉阿金配音':'開啟阿金配音','link'));
- $('pauseVoice').onclick=()=>{toggleVoice();$('pauseVoice').textContent=prefs.voice?'關閉阿金配音':'開啟阿金配音'};
+ pausePanel();
+}
+function pausePanel(){
+ dialog('pause','BREAK TIME',L('飲啖茶先','Tea Break'),
+  '<p>'+L('仲有 <b>'+(game.time/1000).toFixed(1)+'</b> 秒，已經出咗 '+game.index+' 單。','<b>'+(game.time/1000).toFixed(1)+' s</b> left · '+ordersText(game.index)+' served')+'</p>'+
+  btn('continue',L('繼續出餐','Resume'),'raised full',true)+
+  '<div class="pair">'+btn('again',L('重新開始','Restart'))+btn('exit',L('返回主頁','Home'))+'</div>'+btn('pauseVoice',voiceText(),'link'));
+ $('pauseVoice').onclick=()=>{toggleVoice();$('pauseVoice').textContent=voiceText()};
  $('continue').onclick=resume;
  $('again').onclick=()=>start(game.daily,game.invite);$('exit').onclick=home;
 }
@@ -2293,34 +2664,45 @@ function order(){
  if(d.pair===1){g.quick=windowMs;g.pairLive=true}
  else if(!d.pair){g.quick=0;g.pairLive=false}
  $('ticketNo').textContent='#'+String(i+1).padStart(3,'0');
- $('ticket').classList.remove('miss');$('ticket').classList.toggle('special',d.pair>0);
- $('orderTag').textContent=d.pair?'孖寶 '+d.pair+' / 2':g.blind?'盲單':g.daily?'每日挑戰':i%3===0?'堂食':'外賣';
- $('nextCaption').textContent=d.pair===1?'拍檔':'下張';
- $('next').textContent=isBlind(i+1)?'？？？':g.deck[i+1].name;
+ $('ticket').classList.remove('miss');
  drawDish($('dish'),d.name);
- if(g.blind){
-  $('name').textContent='？？？';$('tagline').textContent='估估吓 · 1 秒後揭名';
-  $('orderTag').textContent='盲單 · 睇圖估';
- }else reveal();
- if(d.pair&&g.pairLive)$('tagline').textContent=d.pair===1?'3 秒內送齊兩單 +300':'再送啱呢單 +300';
- if(d.pair&&!g.pairLive){$('ticket').classList.remove('special');$('tagline').textContent='獎勵結束，照常出餐'}
+ renderTicket();
  for(const zone of [$('kitchen'),$('cafe')])zone.classList.remove('correctSide');
  clock();pop($('dish'));
 }
-function reveal(){
- const d=game.deck[game.index];
- $('name').textContent=d.name;$('name').classList.toggle('long',d.name.length>=6);
- $('tagline').textContent=d.sub;
+// Redrawing text never deals another card or resets the mystery/pair timers.
+function renderTicket(){
+ const g=game,i=g.index,d=g.deck[i],miss=$('ticket').classList.contains('miss');
+ const mystery=L('？？？','???');
+ $('ticket').classList.toggle('special',!!d.pair&&g.pairLive);
+ $('orderTag').textContent=d.pair?L('孖寶 ','Pair ')+d.pair+' / 2':g.blind?
+    L('盲單 · 睇圖估','Mystery'):g.daily?L('每日挑戰','Daily Rush'):i%3===0?L('堂食','Dine in'):L('外賣','Takeaway');
+ $('nextCaption').textContent=d.pair===1?L('拍檔','Pair'):L('下張','Next');
+ $('next').textContent=isBlind(i+1)?mystery:dishName(g.deck[i+1]);
+ const name=g.blind?mystery:dishName(d);
+ $('name').textContent=name;
+ $('name').classList.toggle('long',name.length>=(english?14:6));
+ let hint=dishDescription(d);
+ if(g.blind)hint=L('估估吓 · 1 秒後揭名','Name appears in 1 second');
+ if(d.pair&&g.pairLive)hint=d.pair===1?L('3 秒內送齊兩單 +300','Both in 3 seconds +300'):L('再送啱呢單 +300','Serve this one for +300');
+ if(d.pair&&!g.pairLive)hint=L('獎勵結束，照常出餐','Bonus over. Keep serving!');
+ if(miss)hint=d.category==='food'?L('呢單要送去左邊廚房','Send left to Kitchen!'):L('呢單要送去右邊水吧','Send right to Drinks!');
+ $('tagline').textContent=hint;
 }
 function hud(){
  const g=game,hot=g.combo>=5;
+ let hint=!g.started?L('撥餐單或點兩邊，出手先計時','Swipe or tap to start the clock'):
+    g.daily?L('每日挑戰 · ','Daily Rush · ')+showDay(g.date):L('點兩邊、撥餐單或按 A / D 分單','Tap, swipe or use A / D');
  if(g.invite&&g.started){
   const diff=g.points-g.invite.points;
-  $('howto').textContent=diff>0?'已經領先 '+pretty(diff)+' 分！':diff===0?'打和！再送一單！':'仲差 '+pretty(-diff)+' 分追平！';
+  hint=diff>0?L('已經領先 '+pretty(diff)+' 分！','Ahead by '+pretty(diff)+'!'):diff===0?
+    L('打和！再送一單！','It’s a tie! One more!'):L('仲差 '+pretty(-diff)+' 分追平！',pretty(-diff)+' more to tie!');
  }
+ $('howto').textContent=hint;
  $('scene').dataset.state=hot?'rush':'play';
  $('score').textContent=pretty(g.points);$('combo').textContent=g.combo;
- $('mult').textContent=hot?'爆場！':'五連擊';$('multDesc').textContent=hot?'得分 × 2':'雙倍得分';
+ $('mult').textContent=hot?L('爆場！','On fire!'):L('五連擊','5 in a row');
+ $('multDesc').textContent=hot?L('得分 × 2','Score × 2'):L('雙倍得分','Double points');
  Array.from($('pips').children).forEach((el,i)=>el.classList.toggle('lit',i<g.combo));
 }
 function clock(){
@@ -2340,11 +2722,11 @@ function advance(now){
  g.time=Math.max(0,g.time-dt);
  g.lock=Math.max(0,g.lock-dt);
  if(g.blind>0){
-  g.blind=Math.max(0,g.blind-dt);if(!g.blind)reveal();
+  g.blind=Math.max(0,g.blind-dt);if(!g.blind)renderTicket();
  }
  if(g.pairLive){
   g.quick=Math.max(0,g.quick-dt);
-  if(!g.quick){g.pairLive=false;$('tagline').textContent='時間到，照常出餐';$('ticket').classList.remove('special')}
+  if(!g.quick){g.pairLive=false;renderTicket()}
  }
  const whole=Math.ceil(g.time/1000);
  if(whole>0&&whole<g.tick){g.tick=whole;snd.fx('tick')}
@@ -2389,7 +2771,6 @@ function choose(category){
  unlock();
  if(!g.started){
   g.last=now;g.started=true;snd.mode('play');
-  $('howto').textContent=g.daily?'每日挑戰 · '+showDay(g.date):'點兩邊、撥餐單或按 A / D 分單';
  }
  const x=r.left+r.width/2, y=r.top+4;
  if(d.category===category){
@@ -2408,12 +2789,12 @@ function choose(category){
   g.index++;order();
  }else{
   const prevCombo=g.combo;g.failRun++;g.wrong++;g.combo=0;g.lock=285;g.time=Math.max(0,g.time-2000);g.pairLive=false;
-  if(g.blind){g.blind=0;reveal()}
+  g.blind=0;
   $('ticket').classList.add('miss');
   snd.mode('play');snd.fx('wrong');roast(g,prevCombo,d);
-  $('tagline').textContent=d.category==='food'?'呢單要送去左邊廚房':'呢單要送去右邊水吧';
+  renderTicket();
   $(d.category==='food'?'kitchen':'cafe').classList.add('correctSide');
-  fx(x,y,'−2 秒',true);
+  fx(x,y,L('−2 秒','−2 s'),true);
   animate($('ticket'),[0,-10,9,-7,5,0].map(n=>({transform:'translateX('+n+'px)'})),245);
   clock();
  }
@@ -2431,29 +2812,39 @@ function finish(){
 }
 function showResult(){
  const g=game;
- const stats=[['出餐',g.index+' 單'],['錯單',g.wrong],['最高連擊',g.max],['準確率',g.accuracy+'%'],['孖寶',g.pairs+' 組']];
- dialog('result',g.daily?'每日挑戰 · '+showDay(g.date):'收銀處 · 埋單',''+g.rank,
- '<div class="ending"><canvas id="summaryCat"></canvas><div id="summaryLine">'+lines[g.record?'best':'end'][0]+'</div></div>'+
- '<div class="totalScore">'+pretty(g.points)+' 分</div>'+
- (g.invite?'<span id="challengeFlag">'+(g.points>g.invite.points?'贏咗！多 '+pretty(g.points-g.invite.points)+' 分':g.points===g.invite.points?'打成平手！':'相差 '+pretty(g.invite.points-g.points)+' 分，再嚟！')+'</span>':'')+
- '<p>'+(g.record?'<b>刷新'+(g.daily?'今日':'本店')+'紀錄！</b>':'最高分　'+pretty(getBest(g.key)))+'</p>'+
+ const stats=english?[['Served',g.index],['Misses',g.wrong],['Streak',g.max],['Accuracy',g.accuracy+'%'],['Pairs',g.pairs]]:
+   [['出餐',g.index+' 單'],['錯單',g.wrong],['最高連擊',g.max],['準確率',g.accuracy+'%'],['孖寶',g.pairs+' 組']];
+ const diff=g.invite?g.points-g.invite.points:0;
+ const margin=diff>0?L('贏咗！多 '+pretty(diff)+' 分','You won by '+pretty(diff)+'!'):diff===0?L('打成平手！','It’s a tie!'):L('相差 '+pretty(-diff)+' 分，再嚟！','Just '+pretty(-diff)+' short. Try again!');
+ const tip=g.wrong===0&&g.index?L('全單啱晒，阿金請你飲奶茶！','Perfect run! Milk tea’s on Ah Kam!'):
+   g.max<5?L('連啱五單就有雙倍分，再試吓？','Get 5 in a row for double points!'):
+   g.pairs?L('孖寶額外賺咗 '+pretty(g.pairs*300)+' 分！','Pairs earned you '+pretty(g.pairs*300)+' bonus points!'):
+   L('孖寶要 3 秒內連出兩單，快手呀！','Serve both orders in a pair within 3 seconds!');
+ const record=g.daily?L('刷新今日紀錄！','New daily record!'):L('刷新本店紀錄！','New café record!');
+ dialog('result',g.daily?L('每日挑戰 · ','Daily Rush · ')+showDay(g.date):L('收銀處 · 埋單','SHIFT TOTAL'),rankName(g),
+ '<div class="ending"><canvas id="summaryCat"></canvas><div id="summaryLine">'+caption(g.record?'best':'end')+'</div></div>'+
+ '<div class="totalScore">'+scoreText(g.points)+'</div>'+
+ (g.invite?'<span id="challengeFlag">'+margin+'</span>':'')+
+ '<p>'+(g.record?'<b>'+record+'</b>':L('最高分　','Best　')+pretty(getBest(g.key)))+'</p>'+
  '<div class="totals">'+stats.map(([k,v])=>'<div>'+k+'<b>'+v+'</b></div>').join('')+'</div>'+
- (g.daily?goals(g):'<p class="tip">'+(g.wrong===0?'全單啱晒，阿金請你飲奶茶！':g.max<5?'連啱五單就有雙倍分，再試吓？':g.pairs?'孖寶額外賺咗 '+pretty(g.pairs*300)+' 分！':'孖寶要 3 秒內連出兩單，快手呀！')+'</p>')+
- btn('newDish','茶記圖鑑 '+known.size+'/46'+(g.added?'　新收集 '+g.added+' 款':''),'link')+
- btn('again','再開一局','raised full',true)+
- '<div class="pair">'+btn('copy',shareEnabled?'複製挑戰連結':'複製戰績')+btn('exit','返回主頁')+'</div><textarea id="copyArea" aria-label="戰績文字" rows="3" readonly hidden></textarea>'+(shareEnabled?'<p class="receiptTip">朋友打開連結，就可以挑戰同一疊單。</p>':''));
+ (g.daily?goals(g):'<p class="tip">'+tip+'</p>')+
+ btn('newDish',L('茶記圖鑑 ','Menu Book ')+known.size+'/46'+(g.added?L('　新收集 '+g.added+' 款',' · '+g.added+' new'):''),'link')+
+ btn('again',L('再開一局','Play again'),'raised full',true)+
+ '<div class="pair">'+btn('copy',copyText())+btn('exit',L('返回主頁','Home'))+'</div><textarea id="copyArea" aria-label="'+L('戰績文字','Score summary')+'" rows="3" readonly hidden></textarea>'+(shareEnabled?'<p class="receiptTip">'+L('朋友打開連結，就可以挑戰同一疊單。','Friends can use this link to play the same orders.')+'</p>':''));
  $('newDish').onclick=()=>openBook('result');
  $('again').onclick=()=>start(g.daily,g.invite);$('exit').onclick=home;
  $('copy').onclick=async e=>{
   const button=e.currentTarget;
-  const text='《茶記出餐狂潮》'+(g.daily?'每日挑戰 '+showDay(g.date):'35 秒經典局')+' · '+g.rank+'！\n'+pretty(g.points)+' 分，出餐 '+g.index+' 單，最高 '+g.max+' 連擊，孖寶 '+g.pairs+' 組。你又出到幾多單？'+(shareEnabled?'\n'+location.origin+location.pathname+'#vs='+(g.daily?'d':'c')+'-'+g.seed+'-'+g.points:'');
+  const text=L('《茶記出餐狂潮》'+(g.daily?'每日挑戰 '+showDay(g.date):'35 秒經典局')+' · '+g.rank+'！\n'+pretty(g.points)+' 分，出餐 '+g.index+' 單，最高 '+g.max+' 連擊，孖寶 '+g.pairs+' 組。你又出到幾多單？',
+   'Cha Chaan Teng Rush · '+(g.daily?'Daily Rush '+showDay(g.date):'35-second shift')+' · '+rankName(g)+'!\n'+pretty(g.points)+' points, '+ordersText(g.index)+' served, best streak of '+g.max+', '+pairText(g.pairs)+'. Can you beat me?')+
+   (shareEnabled?'\n'+location.origin+location.pathname+'?lang='+(english?'en':'zh')+'#vs='+(g.daily?'d':'c')+'-'+g.seed+'-'+g.points:'');
   clickSound();
   try{
    await navigator.clipboard.writeText(text);
-   button.textContent='已複製！';setTimeout(()=>button.textContent=shareEnabled?'複製挑戰連結':'複製戰績',2300);
+   button.textContent=L('已複製！','Copied!');setTimeout(()=>button.textContent=copyText(),2300);
   }catch{
    if(!button.isConnected)return;
-   const area=$('copyArea');area.value=text;area.hidden=false;area.focus();area.select();button.textContent='請手動複製';
+   const area=$('copyArea');area.value=text;area.hidden=false;area.focus();area.select();button.textContent=L('請手動複製','Copy manually');
   }
  };
 }
@@ -2492,10 +2883,11 @@ window.addEventListener('keydown',e=>{
  if(e.altKey||e.metaKey||e.ctrlKey||e.repeat)return;
  const k=e.key.toLowerCase();
  if($('panel').open){
-  if(view==='pause'&&(k==='p'||k===' ')){e.preventDefault();resume()}
+  if(view==='pause'&&(k==='p'||(k===' '&&!e.target.closest('button')))){e.preventDefault();resume()}
   return;
  }
  if(view==='play'){
+  if(k===' '&&e.target.closest('.language'))return;
   if(k==='escape'||k==='p'||k===' '){e.preventDefault();pause();return}
   if(['arrowleft','arrowright','a','d'].includes(k)){
    e.preventDefault();if(!drag)choose(k==='a'||k==='arrowleft'?'food':'drink');
@@ -2505,7 +2897,7 @@ window.addEventListener('keydown',e=>{
  }
 });
 if(prefs.muted)snd.mute(true);
-resetPet();refreshSound();updateBest();drawCat();respondToInvite();window.addEventListener('hashchange',respondToInvite);
+localise();drawCat();respondToInvite();window.addEventListener('hashchange',respondToInvite);
 drawDish($('wok'),'干炒牛河');drawDish($('glass'),'凍檸茶');
 for(let i=0;i<44;i++){
  const l=document.createElement('i');
